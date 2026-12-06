@@ -1,0 +1,13 @@
+{
+  "name": "rossark0",
+  "owner": {
+    "name": "rossark0"
+  },
+  "plugins": [
+    {
+      "name": "skills",
+      "source": "./",
+      "description": "Teaching agents to draw, animate and sell."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "skills",
+  "description": "Teaching agents to draw, animate and sell.",
+  "version": "0.1.0",
+  "author": {
+    "name": "rossark0"
+  },
+  "homepage": "https://rossark0.com",
+  "repository": "https://github.com/rossark0/skills",
+  "license": "MIT"
+}
