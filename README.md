@@ -23,7 +23,7 @@ From a local checkout, run `npx skills add .` in the repo root.
 - [market-research](skills/market-research/SKILL.md): Research a market and its customers: proof of demand, real customer phrases and competitors.
 - [offer-design](skills/offer-design/SKILL.md): Design offers and prices, with bonuses, guarantees, an offer ladder and US pricing rules.
 - [conversion-copy](skills/conversion-copy/SKILL.md): Write, grade and rewrite conversion copy for ads, sales pages, VSLs, email and checkout.
-- [aso-global](skills/aso-global/SKILL.md): Find App Store and Google Play keywords and write store metadata, one market at a time. In Portuguese.
+- [aso-global](skills/aso-global/SKILL.md): Find App Store and Google Play keywords and write store metadata, one market at a time.
 
 ## License
 

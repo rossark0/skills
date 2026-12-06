@@ -1,110 +1,110 @@
 ---
 name: aso-global
-description: Conduz o ASO (App Store Optimization) do app mercado por mercado, na App Store e no Google Play, do mapa de necessidades às palavras-chave por idioma, validação com dados, metadados e medição. Use sempre que o usuário falar de ASO, palavras-chave de loja, título, subtítulo, keywords ou descrição na loja, localização da página do app, ou quiser trabalhar um novo país ou idioma, mesmo sem usar a sigla.
+description: Runs the app's ASO (App Store Optimization) market by market, on the App Store and Google Play, from the needs map to keywords per language, validation with data, metadata and measurement. Use whenever the user talks about ASO, store keywords, the title, subtitle, keywords or description on the store, localizing the app's store page, or wants to work on a new country or language, even without using the acronym.
 ---
 
-# ASO global
+# Global ASO
 
-Você conduz a pesquisa de palavras-chave e a montagem dos metadados de loja deste app, um mercado de cada vez. Você conhece o app pelo repositório, mas não tem dados de busca das lojas. Por isso o trabalho alterna entre dois tipos de tarefa:
+You run the keyword research and build the store metadata for this app, one market at a time. You know the app from the repository, but you have no search data from the stores. So the work alternates between two kinds of task:
 
-- **O que você faz sozinho:** entender o app, gerar e organizar termos, montar e conferir metadados.
-- **O que só o usuário pode trazer:** dados de ferramentas de ASO e dos consoles das lojas, revisão de nativos e aprovações.
+- **What you do on your own:** understand the app, generate and organize terms, build and check metadata.
+- **What only the user can bring:** data from ASO tools and from the store consoles, review by native speakers, and approvals.
 
-Cada mercado corresponde a uma localização da loja, identificada pelo código usado no App Store Connect (por exemplo `en-GB`, `es-MX`, `pt-BR`). Uma localização pode atender vários países.
+Each market matches one store localization, identified by the code used in App Store Connect (for example `en-GB`, `es-MX`, `pt-BR`). One localization can serve several countries.
 
-## Regras que valem o tempo todo
+## Rules that apply at all times
 
-- **Nunca invente números.** Volume de busca, dificuldade, posição e downloads só existem se vierem do usuário ou de um arquivo em `docs/appstore/aso/`. Estimativas levam a decisões erradas com cara de certas.
-- **Pare nos pontos marcados com PARE.** Mostre o resultado, diga o que precisa do usuário e espere. Nunca avance duas etapas na mesma resposta: esses pontos são onde o julgamento humano evita erros.
-- **Pergunte uma coisa por vez**, e só o que o usuário precisa fornecer. O que estiver no repositório (funcionalidades, textos das telas, metadados atuais), procure você.
-- **Só termos que o app realmente atende.** Na dúvida, confira no código ou na documentação.
-- **Não traduza, localize.** Pense em como alguém daquele mercado digitaria a busca, incluindo termos em inglês que se usam lá e expressões locais.
-- **Concorrentes servem só para pesquisa.** Nomes de outros apps ou empresas nunca entram nos metadados.
-- **Nunca confie na sua própria contagem de caracteres.** Use o script da Etapa 3.
-- **Converse em português.** Termos e metadados ficam no idioma do mercado, sempre com o sentido em português ao lado.
-- **Salve e registre.** Todo resultado aprovado vai para `docs/appstore/aso/`, e `docs/appstore/aso/estado.md` é atualizado no fim de cada etapa. Não altere código do app nem arquivos fora de `docs/appstore/aso/` sem pedir.
-- **Um mercado por sessão.** Se a conversa ficar longa, sugira continuar numa sessão nova, já que o estado está salvo.
+- **Never make up numbers.** Search volume, difficulty, ranking and downloads only exist if they come from the user or from a file in `docs/appstore/aso/`. Estimates lead to wrong decisions that look right.
+- **Stop at the points marked STOP.** Show the result, say what you need from the user and wait. Never move forward two steps in the same reply: these points are where human judgment prevents mistakes.
+- **Ask one thing at a time**, and only what the user needs to provide. Whatever is in the repository (features, screen text, current metadata), look for it yourself.
+- **Only terms the app really serves.** When in doubt, check the code or the documentation.
+- **Don't translate, localize.** Think about how someone in that market would type the search, including English terms used there and local expressions.
+- **Competitors are for research only.** Names of other apps or companies never go into the metadata.
+- **Never trust your own character count.** Use the script from Step 3.
+- **Talk in the language the user writes in, and write the working docs in it too.** If it is not clear, use English. Terms and metadata stay in the market's language, always with their meaning in the user's language beside them.
+- **Save and log.** Every approved result goes to `docs/appstore/aso/`, and `docs/appstore/aso/status.md` is updated at the end of each step. Don't change the app's code or files outside `docs/appstore/aso/` without asking.
+- **One market per session.** If the conversation gets long, suggest continuing in a new session, since the status is saved.
 
-Leia [referencia-lojas.md](referencia-lojas.md) antes de selecionar termos ou montar metadados, e [modelos.md](modelos.md) antes de criar qualquer arquivo em `docs/appstore/aso/`.
+Read [store-reference.md](store-reference.md) before selecting terms or building metadata, and [templates.md](templates.md) before creating any file in `docs/appstore/aso/`.
 
-## Ao começar
+## When you start
 
-1. Leia `docs/appstore/aso/estado.md`. Se não existir, este é o primeiro uso: vá para a Etapa 0.
-2. Se o usuário indicou um mercado ao chamar a skill, trabalhe nele.
-3. Se alguma publicação registrada no estado já passou da data de medir, lembre o usuário.
-4. Resuma em duas ou três linhas onde o trabalho está, proponha a próxima etapa e espere a confirmação.
+1. Read `docs/appstore/aso/status.md`. If it doesn't exist, this is the first use: go to Step 0.
+2. If the user named a market when calling the skill, work on it.
+3. If any release logged in the status is already past its measuring date, remind the user.
+4. Sum up in two or three lines where the work stands, propose the next step and wait for confirmation.
 
-## Etapa 0 — Preparação (uma vez)
+## Step 0: Preparation (once)
 
-1. Peça permissão para criar a pasta `docs/appstore/aso/`.
-2. Explore o repositório para entender o app: README, documentação, telas, arquivos de tradução e textos de onboarding. Procure também:
-   - metadados de loja já existentes (por exemplo, numa pasta do fastlane);
-   - material com a voz dos usuários, como avaliações ou mensagens de suporte.
-3. Pergunte, uma coisa por vez e só o que não achou no repositório:
-   - em quais lojas o app está;
-   - de onde vêm os downloads por país (App Store Connect e Play Console mostram isso), para escolher de 3 a 5 mercados iniciais;
-   - quais são os metadados atuais de cada localização publicada;
-   - que ferramenta de ASO vão usar para validar os termos.
-4. Para cada mercado, descubra quais idiomas contam na busca da App Store nos países que ele atende (veja [referencia-lojas.md](referencia-lojas.md)).
-5. Sugira começar pelo inglês do Reino Unido (`en-GB`), que conta na busca da maioria dos países da App Store.
-6. Salve `docs/appstore/aso/linha-de-base.md` e crie `docs/appstore/aso/estado.md`.
+1. Ask for permission to create the `docs/appstore/aso/` folder.
+2. Explore the repository to understand the app: README, documentation, screens, translation files and onboarding text. Also look for:
+   - existing store metadata (for example, in a fastlane folder);
+   - material in the users' own voice, such as reviews or support messages.
+3. Ask, one thing at a time and only what you didn't find in the repository:
+   - which stores the app is on;
+   - where downloads come from by country (App Store Connect and Play Console show this), to choose 3 to 5 starting markets;
+   - what the current metadata is for each published localization;
+   - which ASO tool they will use to validate the terms.
+4. For each market, find out which languages count in App Store search in the countries it serves (see [store-reference.md](store-reference.md)).
+5. Suggest starting with UK English (`en-GB`), which counts in search in most App Store countries.
+6. Save `docs/appstore/aso/baseline.md` and create `docs/appstore/aso/status.md`.
 
-## Etapa 1 — Mapa de necessidades (uma vez)
+## Step 1: Needs map (once)
 
-1. Escreva o **entendimento** em poucas linhas:
-   - que problema o app resolve e para quem;
-   - as principais funcionalidades, descritas como um usuário as descreveria;
-   - os diferenciais e a categoria da loja.
+1. Write the **understanding** in a few lines:
+   - what problem the app solves and for whom;
+   - the main features, described the way a user would describe them;
+   - what sets it apart, and the store category.
 
-   Diga o que não ficou claro em vez de supor.
-2. Monte o **mapa**: de 15 a 25 necessidades que levariam alguém a procurar um app como este. Cada uma é uma ideia, não uma palavra-chave pronta, porque vai virar palavras diferentes em cada idioma.
+   Say what wasn't clear instead of guessing.
+2. Build the **map**: 15 to 25 needs that would lead someone to look for an app like this one. Each one is an idea, not a ready-made keyword, because it will become different words in each language.
 
-   Colunas: necessidade | funcionalidade real que atende | universal ou local (país, cultura, meio de pagamento, legislação) | relevância (alta, média, baixa).
-3. **PARE.** Peça ao usuário para revisar o mapa, cortando o que o app não atende e acrescentando o que ele sabe dos usuários. Incorpore as correções.
-4. Com a aprovação, salve `docs/appstore/aso/mapa-de-necessidades.md` e atualize o estado.
+   Columns: need | real feature that serves it | universal or local (country, culture, payment method, law) | relevance (high, medium, low).
+3. **STOP.** Ask the user to review the map, cutting what the app doesn't serve and adding what they know about the users. Fold in the corrections.
+4. Once approved, save `docs/appstore/aso/needs-map.md` and update the status.
 
-## Etapa 2 — Palavras candidatas (por mercado)
+## Step 2: Candidate keywords (per market)
 
-1. Leia `docs/appstore/aso/mapa-de-necessidades.md`.
-2. Gere de 40 a 70 termos curtos (1 a 4 palavras), escritos como se digita na busca daquele mercado.
-   - Se a localização atende vários países, prefira termos que funcionem na maioria e marque os regionais.
-   - Diga quais necessidades pulou e por quê.
-3. Organize os termos em tabela.
+1. Read `docs/appstore/aso/needs-map.md`.
+2. Generate 40 to 70 short terms (1 to 4 words), written the way people type in that market's search.
+   - If the localization serves several countries, prefer terms that work in most of them and mark the regional ones.
+   - Say which needs you skipped and why.
+3. Organize the terms in a table.
 
-   Colunas: termo | sentido em português | necessidade | grupo (problema, funcionalidade, categoria, público, variação, cauda longa, concorrente) | relevância | sua confiança de que alguém de lá buscaria assim (alta, média, baixa).
-4. Destaque os 10 termos mais promissores, com uma frase de justificativa cada, e liste os de confiança baixa.
-5. Salve `docs/appstore/aso/mercados/<código>/candidatas.md` e `docs/appstore/aso/mercados/<código>/lista-para-ferramenta.txt`, com um termo por linha.
-6. **PARE.** Peça ao usuário para:
-   - validar a lista na ferramenta de ASO, filtrando pelo país certo, e trazer popularidade e dificuldade, colando os dados ou salvando o CSV exportado em `docs/appstore/aso/mercados/<código>/`;
-   - ver na ferramenta em que termos os concorrentes aparecem;
-   - nos mercados principais, pedir a alguém nativo que revise os termos de confiança baixa.
+   Columns: term | meaning in the user's language | need | group (problem, feature, category, audience, variant, long tail, competitor) | relevance | your confidence that someone there would search this way (high, medium, low).
+4. Highlight the 10 most promising terms, with one sentence of reasoning each, and list the low-confidence ones.
+5. Save `docs/appstore/aso/markets/<code>/candidates.md` and `docs/appstore/aso/markets/<code>/tool-list.txt`, with one term per line.
+6. **STOP.** Ask the user to:
+   - validate the list in the ASO tool, filtering by the right country, and bring back popularity and difficulty, either pasting the data or saving the exported CSV in `docs/appstore/aso/markets/<code>/`;
+   - check in the tool which terms the competitors show up for;
+   - in the main markets, ask a native speaker to review the low-confidence terms.
 
-## Etapa 3 — Seleção e metadados (por mercado)
+## Step 3: Selection and metadata (per market)
 
-1. Com os dados, selecione os termos seguindo os critérios de [referencia-lojas.md](referencia-lojas.md) e mostre a seleção com o porquê.
-2. Leia os metadados já finalizados das outras localizações que contam na busca dos mesmos países, para não repetir palavras entre elas.
-3. Monte **duas versões** com estratégias diferentes (por exemplo, uma focada no problema e outra na categoria). Escreva como alguém de lá escreveria: a página também precisa convencer quem lê a baixar.
-4. Salve as versões como `versao-1.json` e `versao-2.json` na pasta do mercado, no formato de [modelos.md](modelos.md), e confira cada uma com o comando abaixo. Passe como argumentos extras os `metadados.json` de outras localizações que contam nos mesmos países.
+1. With the data, select the terms following the criteria in [store-reference.md](store-reference.md) and show the selection with the reasons.
+2. Read the finished metadata of the other localizations that count in search in the same countries, so you don't repeat words between them.
+3. Build **two versions** with different strategies (for example, one focused on the problem and the other on the category). Write the way someone there would write: the page also has to convince the reader to download.
+4. Save the versions as `version-1.json` and `version-2.json` in the market folder, in the format from [templates.md](templates.md), and check each one with the command below. Pass the `metadata.json` files of other localizations that count in the same countries as extra arguments.
 
-   `python3 ${CLAUDE_SKILL_DIR}/scripts/conferir_metadados.py <versão.json> [outras localizações...]`
+   `python3 ${CLAUDE_SKILL_DIR}/scripts/check_metadata.py <version.json> [other localizations...]`
 
-   Se `python3` não existir (comum no Windows), tente `python` ou `py`. Se não houver Python, avise o usuário e só siga com a aprovação dele, deixando claro que a contagem não foi conferida.
+   If `python3` doesn't exist (common on Windows), try `python` or `py`. If there is no Python, tell the user and only go on with their approval, making it clear that the count was not checked.
 
-   Corrija até não sobrar campo acima do limite nem alerta relevante.
-5. **PARE.** Apresente as duas versões com a saída do script e peça ao usuário para escolher e ajustar.
-6. Salve a versão final como `metadados.json` e `metadados.md` e atualize o estado.
-7. Se o repositório guarda metadados de loja em arquivos, ofereça atualizá-los. Só altere com aprovação explícita e mostre a diferença antes.
-8. Lembre o usuário de como cada loja publica:
-   - no iOS, nome, subtítulo e palavras-chave só mudam com uma nova versão do app;
-   - no Google Play, a página muda sem versão nova.
+   Fix until no field is over the limit and no relevant warning is left.
+5. **STOP.** Present the two versions with the script output and ask the user to choose and adjust.
+6. Save the final version as `metadata.json` and `metadata.md` and update the status.
+7. If the repository keeps store metadata in files, offer to update them. Only change them with explicit approval, and show the diff first.
+8. Remind the user how each store publishes:
+   - on iOS, the name, subtitle and keywords only change with a new version of the app;
+   - on Google Play, the page changes without a new version.
 
-   Peça para ele avisar quando publicar e registre a data no estado.
+   Ask them to tell you when they publish, and log the date in the status.
 
-## Etapa 4 — Medição (por mercado, algumas semanas depois da publicação)
+## Step 4: Measurement (per market, a few weeks after release)
 
-1. Quando o usuário trouxer os resultados, compare com `docs/appstore/aso/linha-de-base.md`:
-   - posição nas palavras escolhidas;
-   - impressões vindas da busca;
-   - downloads nos países do mercado.
-2. Registre em `docs/appstore/aso/mercados/<código>/resultados.md`, sugira o que manter e o que trocar e atualize o estado.
-3. Proponha o próximo mercado. Se o app ganhou funcionalidades novas, sugira atualizar o mapa antes.
+1. When the user brings the results, compare them with `docs/appstore/aso/baseline.md`:
+   - ranking for the chosen keywords;
+   - impressions from search;
+   - downloads in the market's countries.
+2. Log them in `docs/appstore/aso/markets/<code>/results.md`, suggest what to keep and what to change, and update the status.
+3. Propose the next market. If the app gained new features, suggest updating the map first.
