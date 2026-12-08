@@ -672,15 +672,57 @@ export class DotView {
     for (const j of left) { const v = D[j * 8] * 0.55 + D[j * 8 + 1] + Math.random() * 0.03; sweep[j] = v; lo = Math.min(lo, v); hi = Math.max(hi, v); }
     for (const j of left) sweep[j] = hi > lo ? (sweep[j] - lo) / (hi - lo) : 0;
     const draw = Math.min(LIVE.max, Math.max(LIVE.min, left.length * LIVE.perDot));
-    // Spare dots on show fly to the nearest part of what is left (neighbours to neighbours).
+    // Spare dots on show fly to the same place in what is left: each goes to the
+    // free spot at the same relative place (top left to top left, middle to
+    // middle), so the old shape stretches smoothly into the new one.
     const spare = [];
     keep.forEach((i, k) => { if (!kind[k] && this.slot[i] >= 0) spare.push(k); });
-    const band = (xs, ys) => (a, b) => Math.floor(ys(a) * 24) - Math.floor(ys(b) * 24) || xs(a) - xs(b);
-    spare.sort(band((k) => this.pos[keep[k] * 2], (k) => this.pos[keep[k] * 2 + 1] / (S || 1)));
-    const byPlace = left.slice().sort(band((j) => D[j * 8], (j) => D[j * 8 + 1]));
-    const flown = Math.min(spare.length, left.length);
-    const step = left.length / (flown || 1);
-    for (let f = 0; f < flown; f++) { const j = byPlace[Math.floor(f * step)]; owner[j] = spare[f]; kind[spare[f]] = 3; }
+    if (spare.length && left.length) {
+      const box = (xs, ys) => {
+        let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+        for (let a = 0; a < xs.length; a++) { x0 = Math.min(x0, xs[a]); x1 = Math.max(x1, xs[a]); y0 = Math.min(y0, ys[a]); y1 = Math.max(y1, ys[a]); }
+        return (x, y) => [(x - x0) / (x1 - x0 || 1), (y - y0) / (y1 - y0 || 1)];
+      };
+      const sx = spare.map((k) => old[this.slot[keep[k]] * 8]), sy = spare.map((k) => old[this.slot[keep[k]] * 8 + 1]);
+      const lx = left.map((j) => D[j * 8]), ly = left.map((j) => D[j * 8 + 1]);
+      const from = box(sx, sy), to = box(lx, ly);
+      const g = Math.max(4, Math.round(Math.sqrt(left.length / 4)));
+      const cells = new Map();
+      left.forEach((j, a) => {
+        const [u, v] = to(lx[a], ly[a]);
+        const c = Math.min(g - 1, Math.floor(u * g)) * g + Math.min(g - 1, Math.floor(v * g));
+        let l = cells.get(c);
+        if (!l) cells.set(c, (l = []));
+        l.push(a);
+      });
+      const used = new Uint8Array(left.length), rest = [];
+      const order = spare.map((_, a) => a);
+      for (let a = order.length - 1; a > 0; a--) { const b2 = Math.floor(Math.random() * (a + 1)); [order[a], order[b2]] = [order[b2], order[a]]; }
+      for (const a of order) {
+        const [u, v] = from(sx[a], sy[a]);
+        const cu = Math.min(g - 1, Math.floor(u * g)), cv = Math.min(g - 1, Math.floor(v * g));
+        let best = -1, bd = Infinity;
+        for (let r = 0; r <= 3 && best < 0; r++)
+          for (let du = -r; du <= r; du++)
+            for (let dv = -r; dv <= r; dv++) {
+              if (Math.max(Math.abs(du), Math.abs(dv)) !== r) continue;
+              for (const t of cells.get((cu + du) * g + cv + dv) ?? []) {
+                if (used[t]) continue;
+                const [tu, tv] = to(lx[t], ly[t]), d = (tu - u) ** 2 + (tv - v) ** 2;
+                if (d < bd) { bd = d; best = t; }
+              }
+            }
+        if (best < 0) { rest.push(a); continue; }
+        used[best] = 1; owner[left[best]] = spare[a]; kind[spare[a]] = 3;
+      }
+      // Rare: no free spot near; take any free one.
+      let t = 0;
+      for (const a of rest) {
+        while (t < left.length && used[t]) t++;
+        if (t >= left.length) break;
+        used[t] = 1; owner[left[t]] = spare[a]; kind[spare[a]] = 3;
+      }
+    }
     const fresh = left.filter((j) => owner[j] < 0);
 
     // The new pool: the dots kept, then the new ones.
@@ -700,7 +742,7 @@ export class DotView {
       slot[k] = j;
       if (kind[k] === 1) kick[k] = 3; // snap: it is already there
       else if (kind[k] === 2) { kick[k] = 1; delay[k] = now + Math.random() * 120; }
-      else delay[k] = now + sweep[j] * draw * 0.6;
+      else { delay[k] = now + (sweep[j] * 0.5 + Math.random() * 0.2) * draw; kick[k] = 0.5; }
     }
     fresh.forEach((j, f) => {
       const k = keep.length + f, ang = LIVE.angle + (Math.random() - 0.5), r = (LIVE.stroke[0] + Math.random() * (LIVE.stroke[1] - LIVE.stroke[0])) * this.dpr;
