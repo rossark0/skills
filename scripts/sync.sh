@@ -24,4 +24,5 @@ sync rossark-motion-skill rossark-motion-skill SKILL.md MOTION.md templates tool
   demo/PhoneMockup.swift demo/RevealScene.swift demo/render.swift
 sync duolingo-character-style-skill duolingo-character-style SKILL.md reference
 sync rossark-minimal-visual-explainer rossark-minimal-visual-explainer SKILL.md assets scripts
+sync rossark-particles-drawing rossark-particles-drawing SKILL.md tools
 git status --short skills

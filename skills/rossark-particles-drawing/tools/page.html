@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>dots</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #1b1b1b; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+  #log { position: fixed; left: 16px; bottom: 12px; font: 12px/1.4 ui-sans-serif, system-ui; color: #8a8a8a; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="log"></div>
+<script type="module">
+  import { learn, place, pack, DotView } from "./dots.js";
+  const q = new URLSearchParams(location.search);
+  const log = (s) => (document.getElementById("log").textContent = s);
+  const opts = {
+    mask: q.get("mask") || "auto",
+    depth: q.get("depth") || "auto",
+    invert: q.has("invert"),
+    relief: +(q.get("relief") || 0.3),
+  };
+  const dots = +(q.get("dots") || 22000);
+  const view = new DotView(document.getElementById("c"));
+  window.view = view;
+  try {
+    const srcs = (q.get("img") || "").split("|").filter(Boolean);
+    const sets = [];
+    for (const [i, src] of srcs.entries()) {
+      log(`learning ${i + 1}/${srcs.length}…`);
+      const set = place(await learn(src, opts), { dots });
+      sets.push(set);
+      if (i === 0) view.show(set);
+    }
+    window.__dots = sets.map(pack);
+    log(q.has("bake") || !sets.length ? "" : "drop an image here");
+    // Several images: it reorganizes from one into the next.
+    if (sets.length > 1 && !q.has("bake")) {
+      let k = 0;
+      setInterval(() => view.show(sets[(k = (k + 1) % sets.length)]), +(q.get("every") || 7000));
+    }
+  } catch (e) {
+    window.__dots = { error: String(e && e.message ? e.message : e) };
+    log(String(e));
+  }
+  // Drop any image to draw it (it stays in this tab).
+  addEventListener("dragover", (e) => e.preventDefault());
+  addEventListener("drop", async (e) => {
+    e.preventDefault();
+    const f = e.dataTransfer.files[0];
+    if (!f) return;
+    log("learning…");
+    const url = URL.createObjectURL(f);
+    view.show(place(await learn(url, opts), { dots }));
+    log("");
+  });
+</script>
+</body>
+</html>

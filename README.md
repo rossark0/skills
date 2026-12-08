@@ -17,6 +17,7 @@ From a local checkout, run `npx skills add .` in the repo root.
 ## Skills
 
 - [rossark-motion-skill](skills/rossark-motion-skill/SKILL.md): Bring anything drawn to life with calm, believable 60 fps motion, in React Native and SwiftUI. Own repo: [rossark0/rossark-motion-skill](https://github.com/rossark0/rossark-motion-skill).
+- [rossark-particles-drawing](skills/rossark-particles-drawing/SKILL.md): Draw anything in white dots, even an SVG the agent writes line by line while it talks, with motion where no dot ever jumps. Own repo: [rossark0/rossark-particles-drawing](https://github.com/rossark0/rossark-particles-drawing).
 - [duolingo-character-style](skills/duolingo-character-style/SKILL.md): Draw people and characters in Duolingo's flat illustration style, with rules measured from its brand guide. Own repo: [rossark0/duolingo-character-style-skill](https://github.com/rossark0/duolingo-character-style-skill).
 - [rossark-minimal-visual-explainer](skills/rossark-minimal-visual-explainer/SKILL.md): Build a quiet one-page visual explainer for research, comparisons and how-tos. Own repo: [rossark0/rossark-minimal-visual-explainer](https://github.com/rossark0/rossark-minimal-visual-explainer).
 - [business-diagnosis](skills/business-diagnosis/SKILL.md): Interview a founder, keep a living Business Sheet, find the bottleneck and the next step.
