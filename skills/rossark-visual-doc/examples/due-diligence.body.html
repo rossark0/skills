@@ -1,0 +1,455 @@
+<h1>Postiz, Fastlane and the other ReelFarm competitors, studied like a due diligence file</h1>
+<p class="sub">Postiz and Fastlane in depth, then Larry, Handler, Distribewt, Genviral, Post Bridge and the rest. Public sources only, read Dec 7, 2026. No sign-ups, no purchases.</p>
+<p class="pos">Two winners, two opposite routes. Postiz ($520.5k MRR, Stripe-verified) grew by being open source and the tool AI agents call. Fastlane ($69k MRR two months after launch, claimed) grew by closed, app-first UX, 2,000 customer calls and venture money.</p>
+<div class="who"><div class="av">ND</div><div><b>Nevo David</b><br>Postiz founder · <a href="https://x.com/wickedguro">@wickedguro</a> · founded Jul 2024 · solo plus one dev-rel hire · bootstrapped</div></div>
+<div class="kpis">
+<div class="kpi">{i:dollar}<b>$520.5k</b><span>MRR, Stripe-verified, Dec 7 2026</span></div>
+<div class="kpi">{i:trend}<b>+35.5%</b><span>MRR in the last 30 days</span></div>
+<div class="kpi">{i:users}<b>15,272</b><span>active subscriptions</span></div>
+<div class="kpi">{i:coins}<b>$2.35M</b><span>all-time revenue</span></div>
+<div class="kpi">{i:exit}<b>11.2%</b><span>monthly churn, Oct 15, his number</span></div>
+<div class="kpi">{i:globe}<b>524.2K</b><span>site visits, Oct 2026</span></div>
+</div>
+<div class="legend">
+<div><span class="tag fact">VERIFIED</span>proof shown (Stripe-verified page or dashboard)</div>
+<div><span class="tag">CLAIMED</span>the founder or someone else said it, no proof</div>
+<div><span class="tag est">ESTIMATED</span>my math</div>
+</div>
+
+<h2>{i:check}Verdict</h2>
+<div class="duo">
+<div class="tile"><b>{i:trophy}Postiz</b>An open-source social scheduler that turned into "the posting tool for your AI agent". Real, verified scale and still accelerating. Main risks: free self-hosted copies, platform API changes and a one-person core.</div>
+<div class="tile"><b>{i:zap}Fastlane</b>Remixes viral formats for your product; you swipe to approve and it posts to TikTok, Reels and Shorts. Fastest launch in the set, VC-backed, closed source. Now moving toward a paid-ads agent for bigger brands.</div>
+</div>
+<div class="tile" style="margin-bottom:14px"><b>{i:layers}Everyone else</b>Mostly small or unpublished. Only Post Bridge ($50.4k MRR, verified) and ReelFarm (~$30k a month, claimed) show real numbers. Distribewt already pivoted away on Dec 5.</div>
+<p><span class="tag fact">VERIFIED</span>Postiz: $520,531 MRR, $574k revenue in the last 30 days, 15,272 active subscriptions, founded Jul 24, 2024 (<a href="https://trustmrr.com/startup/postiz">TrustMRR</a>, synced Dec 7). <span class="tag fact">VERIFIED</span>Post Bridge: $50,423 MRR, 1,618 subscriptions (<a href="https://trustmrr.com/startup/post-bridge">TrustMRR</a>, synced Dec 6).</p>
+<p><span class="tag">INFERENCE</span>Tying a post to a paying user is claimed, not proven. Fastlane's site says its analytics attribute signups and sales to each post, but how is not public. Larry does it by hand with RevenueCat. Postiz compares trial weeks. A product that proves the link, for apps, is still open.</p>
+
+<h2>{i:dollar}Revenue, side by side</h2>
+<p>Only numbers that are public. Bars use a square-root scale so small products stay visible.</p>
+__REVBARS__
+
+<!-- POSTIZ -->
+<h2>{i:box}Postiz</h2>
+<div class="tg">
+<div class="tabs">
+<button class="tab" data-p="p-what" aria-selected="true">{i:user}Who and what</button>
+<button class="tab" data-p="p-prod" aria-selected="false">{i:grid}Product</button>
+<button class="tab" data-p="p-offer" aria-selected="false">{i:tag}Offer</button>
+<button class="tab" data-p="p-cust" aria-selected="false">{i:quote}Customers</button>
+<button class="tab" data-p="p-team" aria-selected="false">{i:wrench}Team and costs</button>
+</div>
+
+<section class="panel on" id="p-what">
+<div class="meta"><div>Founder <b>Nevo David</b></div><div>Founded <b>Jul 2024</b></div><div>Code <b>open source, AGPL-3.0</b></div><div>GitHub <b>41.0K stars</b></div></div>
+<p>A social media scheduler for 30+ channels, open source and also sold as a hosted plan. Since early 2026 it sells itself as the place where AI agents (OpenClaw, ChatGPT, Claude) post for you.</p>
+<div class="steps">
+<div class="st"><div class="num">1</div><div><b>Growth lead before founder</b>Head of growth at Novu (an open-source notifications company) before Postiz. <span class="tag">CLAIMED</span></div></div>
+<div class="st"><div class="num">2</div><div><b>Earlier tries</b>Linvo in 2021, then Gitroom. A $12K SEO test that did not pay back. <span class="tag">CLAIMED</span></div></div>
+<div class="st"><div class="num">3</div><div><b>Open-sourced in Sep 2024</b>GitHub stars went from about 3K to 14K. Product Hunt #1 in Nov 2024. <span class="tag">CLAIMED</span></div></div>
+<div class="st"><div class="num">4</div><div><b>Plateau, then the agent pivot</b>Stuck at $3k to $6k MRR. Automation features took it to $12k; agent features (CLI, MCP, skill) took it from there. <span class="tag">CLAIMED</span></div></div>
+</div>
+</section>
+
+<section class="panel" id="p-prod">
+<table>
+<tr><th>Part</th><th>What it does</th></tr>
+<tr><td class="y icn">{is:share}Scheduler</td><td>Post and schedule to 30+ channels from one calendar, with analytics.</td></tr>
+<tr><td class="y icn">{is:cpu}Hosted MCP</td><td>Agents connect with OAuth and post, schedule and read results.</td></tr>
+<tr><td class="y icn">{is:key}CLI and skill</td><td>postiz-agent CLI and a ClawHub skill, so OpenClaw-style agents can drive it.</td></tr>
+<tr><td class="y icn">{is:link}API, webhooks</td><td>On every plan, not only the top one.</td></tr>
+<tr><td class="y icn">{is:box}Self-host</td><td>The same code, free, on your own server.</td></tr>
+</table>
+<p class="small">What the marketing sells is outcomes (TikTok slideshows, AI UGC, AI videos made by your agent), not "scheduling". <span class="tag">CLAIMED</span> founder, Dec 1 article.</p>
+</section>
+
+<section class="panel" id="p-offer">
+<div class="duo">
+<div class="tile"><b>{i:card}Plans</b>$29, $39, $49, $99 a month.<br>Yearly: $23, $31, $39, $79 a month.</div>
+<div class="tile"><b>{i:clock}Trial and refunds</b>7-day trial at $0. Refund of up to one month, asked within 120 days.</div>
+</div>
+<p><span class="tag est">ESTIMATED</span>Average revenue per subscription: $520,531 ÷ 15,272 ≈ <span class="ink">$34 a month</span>, so most people sit on the lower plans or yearly billing.</p>
+</section>
+
+<section class="panel" id="p-cust">
+<div class="duo">
+<div class="tile"><b>{i:star}G2: 4.8 from 51 reviews</b>Praise centers on price against Buffer-style tools, the number of channels and the API.</div>
+<div class="tile"><b>{i:alert}Trustpilot: 3.5 from 16</b>Split: 62% five stars, 38% one star. Complaints: billing, AI-run support, failed posts, the UI.</div>
+</div>
+<h3>{i:users}Who pays and why</h3>
+<table>
+<tr><th>Who</th><th>Why they pay</th><th>Proof</th></tr>
+<tr><td class="y">Indie app founders running agents</td><td>Their agent needs a place to post; Postiz is the default in the viral guides.</td><td><span class="tag">CLAIMED</span> Oliver Henry's Larry posts through Postiz</td></tr>
+<tr><td class="y">Founders copying the "Larry loop"</td><td>Same stack, more volume.</td><td><span class="tag">CLAIMED</span> Ernesto Lopez scaled the strategy to $70K MRR (third-party write-up)</td></tr>
+<tr><td class="y">Agencies, creators</td><td>Many channels, low price, API on every plan.</td><td>G2 reviews</td></tr>
+<tr><td class="y">Developers</td><td>Open source, can read or host the code.</td><td>41.0K GitHub stars</td></tr>
+</table>
+<p class="small">Reddit could not be opened from the browser here, so this tab uses X, G2, Trustpilot and public write-ups.</p>
+</section>
+
+<section class="panel" id="p-team">
+<div class="duo">
+<div class="tile"><b>{i:user}People</b>Nevo alone until Mar 2026, then a dev-rel hire. 80+ open-source contributors. Based in Phuket. <span class="tag">CLAIMED</span></div>
+<div class="tile"><b>{i:wrench}Infrastructure</b>Outage on Oct 22, 2026. Moving from Railway to AWS. Manual deploys with 2FA. <span class="tag">CLAIMED</span></div>
+</div>
+<table>
+<tr><th>Known cost</th><th>Amount</th><th>Label</th></tr>
+<tr><td class="y icn">{is:search}Google Ads</td><td>$1.47 per trial (Jun 2026)</td><td><span class="tag">CLAIMED</span></td></tr>
+<tr><td class="y icn">{is:share}Paid reposts of creator articles</td><td>$60 to $350 each, 20 to 30 per article</td><td><span class="tag">CLAIMED</span></td></tr>
+<tr><td class="y icn">{is:mega}Influencer system</td><td>$1k a month plus $50 per affiliate</td><td><span class="tag">CLAIMED</span></td></tr>
+<tr><td class="y icn">{is:cpu}Hosting, AI, payroll</td><td>Not public</td><td>gap</td></tr>
+</table>
+</section>
+</div>
+
+<h3>{i:chart}MRR, Dec 2024 to Dec 2026</h3>
+__CHART__
+<div class="legend" style="margin-top:2px"><div>{is:trend}solid: MRR the founder posted</div><div>filled end dot: TrustMRR, Stripe-verified</div></div>
+
+<h3>{i:zap}What drove each step</h3>
+<div class="steps">
+<div class="st"><div class="num">1</div><div><b>$1.5k → $14k (Dec 2024 to Nov 2025): open source and automation</b>GitHub stars and Product Hunt brought users; automation features lifted it off the $3k to $6k plateau. Churn was still 23%. <span class="tag">CLAIMED</span></div></div>
+<div class="st"><div class="num">2</div><div><b>$20k → $76k (Feb to Apr 2026): OpenClaw and Larry</b>Postiz shipped a CLI, MCP and a ClawHub skill. Oliver Henry's Larry article (7M views) named Postiz as the posting step; the founder says trials hit about 700 a day. <span class="tag">CLAIMED</span></div></div>
+<div class="st"><div class="num">3</div><div><b>$76k → $170k (Apr to Aug 2026): better trials, lower churn</b>Weekly trials fell from 400 to 265 but converted better; churn fell to 14%. Google Ads at $1.47 a trial. <span class="tag">CLAIMED</span></div></div>
+<div class="st"><div class="num">4</div><div><b>$170k → $446k (Aug to Nov 2026): every assistant, not one agent</b>Messaging moved from OpenClaw to ChatGPT, Claude, Grok and others; listed in their app directories. Creator articles with outcome titles plus paid reposts. <span class="tag">CLAIMED</span></div></div>
+<div class="st"><div class="num">5</div><div><b>$446k → $520.5k (Nov 20 to Dec 7)</b>Same machine, still compounding. <span class="tag fact">VERIFIED</span> end point.</div></div>
+</div>
+
+<h3>{i:exit}Churn, his monthly numbers</h3>
+<div class="bars">
+<div class="bar"><span>Nov 2025</span><div class="track"><div class="fillb c" style="width:100%"></div></div><span class="v">23%</span></div>
+<div class="bar"><span>Dec 2025</span><div class="track"><div class="fillb c" style="width:87%"></div></div><span class="v">20%</span></div>
+<div class="bar"><span>May 2026</span><div class="track"><div class="fillb c" style="width:83%"></div></div><span class="v">19%</span></div>
+<div class="bar"><span>Jul 2026</span><div class="track"><div class="fillb c" style="width:61%"></div></div><span class="v">14%</span></div>
+<div class="bar"><span>Early Oct 2026</span><div class="track"><div class="fillb c" style="width:65%"></div></div><span class="v">15%</span></div>
+<div class="bar"><span>Oct 15, 2026</span><div class="track"><div class="fillb" style="width:49%"></div></div><span class="v">11.2%</span></div>
+</div>
+<p class="small"><span class="tag">CLAIMED</span> all from the founder's posts. For comparison, ReelFarm's founder says 25 to 30%.</p>
+
+<h2>{i:funnel}Postiz funnel and distribution</h2>
+<p>Every way people find Postiz, and the path from first visit to paid, churn or self-host.</p>
+<div class="scroll"><div class="fig">
+__FUNNEL__
+</div></div>
+<table>
+<tr><th>Similarweb, postiz.com, Oct 2026</th><th>Value</th></tr>
+<tr><td class="y">Visits</td><td>524.2K, up 14.2%</td></tr>
+<tr><td class="y">Top traffic source</td><td>Organic search, 40.35%</td></tr>
+<tr><td class="y">Top countries</td><td>US 30.2%, France 9.2%, India 7.9%</td></tr>
+<tr><td class="y">Engagement</td><td>2:14 a visit, 3.06 pages</td></tr>
+<tr><td class="y">Where visitors go next</td><td>GitHub, TikTok, ChatGPT</td></tr>
+</table>
+<p><span class="tag est">ESTIMATED</span>About <span class="ink">$1.10 of revenue per visit</span> ($574k last-30-day revenue ÷ 524.2K October visits; different windows, so rough).</p>
+
+<h2>{i:cpu}How it sells to AI agents</h2>
+<div class="steps">
+<div class="st"><div class="num">1</div><div><b>Be callable</b>Hosted MCP with OAuth, a CLI, a skill file and API on every plan. An agent can sign in and post without a human opening the app.</div></div>
+<div class="st"><div class="num">2</div><div><b>Be listed where agents look</b>Listed in ChatGPT, Claude, Grok, Perplexity, Muse, Composio, Manus, Canva, Vercel and more. Not yet in Anthropic's verified connectors or Kimi (his Dec 3 post). <span class="tag">CLAIMED</span></div></div>
+<div class="st"><div class="num">3</div><div><b>Be in the recipe</b>Viral agent guides name Postiz as the posting step, so every copy of the recipe installs it.</div></div>
+<div class="st"><div class="num">4</div><div><b>Be findable per agent and platform</b>Programmatic pages for each pairing (an agent name × a social platform).</div></div>
+</div>
+<h3>{i:bulb}Why it works</h3>
+<div class="duo">
+<div class="tile"><b>{i:repeat}Chosen once, used daily</b>When an agent is set up with a tool, the human rarely switches it. Churn falling from 23% to 11.2% fits this. <span class="tag">INFERENCE</span></div>
+<div class="tile"><b>{i:layers}The agent hides the UI</b>Trustpilot complaints are about UI and support; people driving it through an agent touch neither. <span class="tag">INFERENCE</span></div>
+<div class="tile"><b>{i:book}Open code is known code</b>41K stars and public docs mean models and agents already know how to use it. <span class="tag">INFERENCE</span></div>
+<div class="tile"><b>{i:spark}He moved with the agents</b>Went from OpenClaw to every big assistant in Oct 2026 instead of staying tied to one. <span class="tag">CLAIMED</span></div>
+</div>
+
+<h2>{i:alert}Postiz risks</h2>
+<table>
+<tr><th>Risk</th><th>Why it matters</th></tr>
+<tr><td class="y icn">{is:box}Self-host</td><td>The full product is free to self-host (AGPL), so price-sensitive users can leave.</td></tr>
+<tr><td class="y icn">{is:grid}No code moat</td><td>The founder says so himself. Genviral already markets "Replaces Postiz".</td></tr>
+<tr><td class="y icn">{is:broken}Platform APIs</td><td>TikTok, Instagram and X can change or limit posting access at any time.</td></tr>
+<tr><td class="y icn">{is:user}One person</td><td>Product, growth and deploys still run through Nevo.</td></tr>
+<tr><td class="y icn">{is:wrench}Reliability</td><td>Oct 22 outage, infrastructure move in progress, posting-failure reviews.</td></tr>
+<tr><td class="y icn">{is:card}Billing trust</td><td>38% one-star on Trustpilot, mostly billing and support.</td></tr>
+<tr><td class="y icn">{is:cpu}Agent fashion</td><td>Growth rides on whichever agent is hot; he has already had to switch once.</td></tr>
+</table>
+
+<!-- FASTLANE -->
+<h2>{i:zap}Fastlane</h2>
+<div class="who"><div class="av">GT</div><div><b>Gaurav Thapa</b> with Jock Ferguson and Anish<br>Sydney, then San Francisco · <a href="https://x.com/gauravsbuilding">@gauravsbuilding</a> · started Nov 2025 · VC-backed</div></div>
+<div class="kpis">
+<div class="kpi">{i:dollar}<b>$69k MRR</b><span>software only, ~2 months after launch</span></div>
+<div class="kpi">{i:trend}<b>$1M ARR</b><span>"across the business", same interview</span></div>
+<div class="kpi">{i:flag}<b>AUD 120k</b><span>ARR by end of launch week, Mar 2026</span></div>
+<div class="kpi">{i:users}<b>1,000+</b><span>paid users at that point</span></div>
+<div class="kpi">{i:chat}<b>~2,000</b><span>customer calls since Aug 2025</span></div>
+<div class="kpi">{i:globe}<b>237.1K</b><span>site visits, Oct 2026, down 20.9%</span></div>
+</div>
+<p class="small">All revenue and user numbers are <span class="tag">CLAIMED</span> by the founder (Starter Story, X, LinkedIn). Nothing is Stripe-verified on a public page. Currency of the $69k is not stated.</p>
+
+<div class="tg">
+<div class="tabs">
+<button class="tab" data-p="f-what" aria-selected="true">{i:user}Who and what</button>
+<button class="tab" data-p="f-prod" aria-selected="false">{i:grid}Product</button>
+<button class="tab" data-p="f-offer" aria-selected="false">{i:tag}Offer</button>
+<button class="tab" data-p="f-cust" aria-selected="false">{i:quote}Customers</button>
+<button class="tab" data-p="f-team" aria-selected="false">{i:wrench}Team and costs</button>
+</div>
+
+<section class="panel on" id="f-what">
+<p>An AI short-form content engine. You paste your website; it learns the product and tone, remixes formats already trending in your niche into posts for you, lets you swipe through them like Tinder, and schedules the ones you keep to TikTok, Reels, Shorts and LinkedIn.</p>
+<div class="steps">
+<div class="st"><div class="num">1</div><div><b>Jul 2025: Cast AI, too broad</b>A do-everything marketing tool (SEO, AI search, Reddit replies, short video). Gaurav started posting on X the same month with 0 followers.</div></div>
+<div class="st"><div class="num">2</div><div><b>Aug to Oct 2025: calls, then the cut</b>About 20 customer calls a week. In October they dropped everything except short-form video.</div></div>
+<div class="st"><div class="num">3</div><div><b>Dec 2025: paid beta</b>About 2,000 on the waitlist, about $16k ARR from paying beta users. Seed round in early 2026, amount not disclosed.</div></div>
+<div class="st"><div class="num">4</div><div><b>Mar 23, 2026: launch</b>#3 Product of the Day (432 upvotes), 3,000+ businesses signed up, over AUD 120k ARR by the end of the week.</div></div>
+<div class="st"><div class="num">5</div><div><b>Apr to Jun 2026: San Francisco</b>The three founders moved to SF (Founders, Inc. Canopy program). "5x'd our ARR" in the first month there, then $69k MRR and 1,000+ paid users.</div></div>
+<div class="st"><div class="num">6</div><div><b>Sep to Dec 2026: V2, bigger ambitions</b>A new round closed, a $20,000 bounty for hire referrals, "the Stripe for marketing". The site now leads with Senna, an agent that also runs Meta ads.</div></div>
+</div>
+<p class="small">Timeline from a Superframeworks case study built on the Starter Story interview, plus Gaurav's X and LinkedIn posts. <span class="tag">CLAIMED</span></p>
+</section>
+
+<section class="panel" id="f-prod">
+<table>
+<tr><th>Part</th><th>What it does</th></tr>
+<tr><td class="y icn">{is:globe}Paste your URL</td><td>Senna, the agent, reads your site and studies competitors and trends in your niche.</td></tr>
+<tr><td class="y icn">{is:wand}Generate in bulk</td><td>AI UGC videos (1,000+ AI characters, 2,000+ real human clips), slideshows, hook and demo videos, memes, remixes of live trends.</td></tr>
+<tr><td class="y icn">{is:layers}Blitz mode</td><td>Swipe right to approve, left to discard. Nothing posts without a yes.</td></tr>
+<tr><td class="y icn">{is:cal}Scheduler</td><td>Native posting to TikTok, Instagram Reels, YouTube Shorts and LinkedIn, weeks ahead.</td></tr>
+<tr><td class="y icn">{is:chart}Analytics</td><td>The site says signups and sales are attributed to each post. The method is not described publicly.</td></tr>
+<tr><td class="y icn">{is:target}Paid ads (V2)</td><td>Senna builds, launches and iterates Meta ad campaigns; Enterprise is for teams spending $50k+ a month on Meta.</td></tr>
+<tr><td class="y icn">{is:cpu}API and MCP</td><td>Linked from the site footer; a hosted MCP server at api.usefastlane.ai.</td></tr>
+</table>
+</section>
+
+<section class="panel" id="f-offer">
+<div class="scroll"><table>
+<tr><th>Plan</th><th>Price</th><th>Credits a month</th><th>Roughly makes</th></tr>
+<tr><td class="y">Starter</td><td>$29 / mo</td><td>500</td><td>41 images or 2 videos of 15 s, 1 social account</td></tr>
+<tr><td class="y">Growth</td><td>$79 / mo</td><td>2,000</td><td>166 images or 8 videos, 10 accounts, 3 seats</td></tr>
+<tr><td class="y">Pro</td><td>$199 / mo</td><td>7,500</td><td>625 images or 31 videos, 500 accounts, 10 seats</td></tr>
+<tr><td class="y">Enterprise</td><td>custom</td><td>pooled</td><td>30-day pilot, for $50k+/mo Meta spenders</td></tr>
+</table></div>
+<div class="duo">
+<div class="tile"><b>{i:user}Warmed accounts</b>$100 a month per real TikTok or Instagram account warmed by humans, plus $1.50 per post upload.</div>
+<div class="tile"><b>{i:wrench}Done for you</b>An agency service that buys, warms and posts for you. Price on request.</div>
+</div>
+<p><span class="tag est">ESTIMATED</span>On Starter, a 15-second video costs about <span class="ink">$14.50</span> and an image about <span class="ink">$0.70</span> in plan value, so videos are the expensive part. A free trial exists; length and refund terms are not on the page.</p>
+</section>
+
+<section class="panel" id="f-cust">
+<div class="duo">
+<div class="tile"><b>{i:users}Who</b>Solopreneurs, indie hackers and solo developers building apps and SaaS, per the founder. Visitors: US 49.9%, Australia 10.1%, India 7.0% (Similarweb, Oct).</div>
+<div class="tile"><b>{i:star}Reviews</b>Trustpilot 3.4 from only 2 reviews: one praises the clean scheduler, one could not find account deletion. Too few to judge.</div>
+</div>
+<h3>{i:bulb}Why people pay</h3>
+<table>
+<tr><th>Reason</th><th>Evidence</th></tr>
+<tr><td class="y">Never facing a blank page</td><td>It generates a surplus every week; you only pick. Founder pitch: "thousands of pieces of content".</td></tr>
+<tr><td class="y">Approving is fast</td><td>The swipe UI came from silent usability tests; the founder credits it for the growth.</td></tr>
+<tr><td class="y">Video without filming</td><td>AI and real-human UGC clips, which slideshow-only tools do not make.</td></tr>
+<tr><td class="y">One place to post</td><td>Native scheduling to four platforms.</td></tr>
+<tr><td class="y">Promise of money per post</td><td>Attribution of signups and sales per post, as marketed.</td></tr>
+</table>
+<p class="small">No public customer case with revenue numbers was found. The founder's own Jan 2026 post shows him reaching $500 MRR on a micro SaaS by posting 2 to 3 pieces a day for a month.</p>
+</section>
+
+<section class="panel" id="f-team">
+<div class="duo">
+<div class="tile"><b>{i:users}People</b>Three founders (Gaurav technical, Jock non-technical, Anish), engineers added in SF. Jock built the internal customer dashboard with Claude Code.</div>
+<div class="tile"><b>{i:coins}Money</b>Seed in early 2026, a second round by Sep 2026, amounts not disclosed. SF office and hiring, so burn is real; size unknown.</div>
+</div>
+<div class="chips" style="margin-top:6px">
+<span class="chip">Convex</span><span class="chip">Vercel</span><span class="chip">Railway</span><span class="chip">Clerk</span><span class="chip">Resend</span><span class="chip">Axiom</span><span class="chip">OpenAI</span><span class="chip">Claude</span><span class="chip">Fal AI</span><span class="chip">Claude Code Max 20x</span>
+</div>
+<p class="small" style="margin-top:10px">Stack as Gaurav listed it on Starter Story. AI generation (images and video) is the main variable cost, which is why plans are metered in credits. <span class="tag">INFERENCE</span></p>
+</section>
+</div>
+
+<h3>{i:chart}Revenue claims, in order</h3>
+<div class="bars">
+<div class="bar"><span>Dec 2025, beta</span><div class="track"><div class="fillb c" style="width:12.6%"></div></div><span class="v">$16k ARR</span></div>
+<div class="bar"><span>Mar 2026, launch week</span><div class="track"><div class="fillb c" style="width:34.6%"></div></div><span class="v">AUD 120k</span></div>
+<div class="bar"><span>~Jun 2026, software</span><div class="track"><div class="fillb c" style="width:91%"></div></div><span class="v">$828k</span></div>
+<div class="bar"><span>~Jun 2026, all business</span><div class="track"><div class="fillb" style="width:100%"></div></div><span class="v">$1M ARR</span></div>
+</div>
+<p class="small">Square-root scale. $828k is $69k MRR × 12. <span class="tag est">ESTIMATED</span>The gap to $1M (about $170k a year) would come from the agency service, warmed accounts and per-post fees. <span class="tag est">ESTIMATED</span>$69k ÷ 1,000+ paid users ≈ <span class="ink">$69 or less per user</span>, about twice Postiz's $34. No revenue figure after mid-2026 was found; LinkedIn only says "7-figures ARR".</p>
+
+<h3>{i:zap}What drove the growth</h3>
+<div class="steps">
+<div class="st"><div class="num">1</div><div><b>Narrowing after calls</b>About 2,000 calls, booked by a rainbow "Book a call, get 7 days extra access" button in the app. Calls killed the broad product and produced the swipe UI.</div></div>
+<div class="st"><div class="num">2</div><div><b>Building in public before launch</b>X from 0 followers in Jul 2025 to ~700 and a 1,500 to 2,000 waitlist by late 2025, each signup emailed an invite to a call.</div></div>
+<div class="st"><div class="num">3</div><div><b>A stacked launch</b>X launch post (210k to 250k views), LinkedIn launch and Product Hunt #3 on the same day.</div></div>
+<div class="st"><div class="num">4</div><div><b>The product markets itself</b>"We've grown Fastlane primarily by using the product itself as our core distribution engine": high-volume posting to TikTok, Reels and Shorts.</div></div>
+<div class="st"><div class="num">5</div><div><b>Media flywheel</b>The Starter Story video (about 200k views by Gaurav's count) and curated founder posts on X, such as a paid-ads breakdown with 174K views.</div></div>
+</div>
+
+<h3>{i:funnel}Fastlane funnel</h3>
+<div class="scroll"><div class="fig">
+__FFUNNEL__
+</div></div>
+<table>
+<tr><th>Similarweb, usefastlane.ai, Oct 2026</th><th>Value</th></tr>
+<tr><td class="y">Visits</td><td>237.1K, down 20.9% (the brand is moving to fastlane.ai, so some traffic may sit there)</td></tr>
+<tr><td class="y">Top sources</td><td>Direct 50.9%, then organic search, then organic social</td></tr>
+<tr><td class="y">Paid search</td><td>about 1% of search traffic</td></tr>
+<tr><td class="y">Social traffic from</td><td>X first, then YouTube and TikTok</td></tr>
+<tr><td class="y">Engagement</td><td>3:18 a visit, 5.15 pages, 38.5% bounce</td></tr>
+<tr><td class="y">Name clash</td><td>Similarweb's closest "similar site" is fastlane.tools, the unrelated open-source iOS build tool</td></tr>
+</table>
+
+<h3>{i:book}Open source or open distribution?</h3>
+<table>
+<tr><th>Question</th><th>Answer</th></tr>
+<tr><td class="y">Is any code open source?</td><td><span class="pill off">No</span> No public repository found, and the pricing page and docs links do not mention it.</td></tr>
+<tr><td class="y">Can agents use it?</td><td><span class="pill mid">Yes</span> Public API docs and a hosted MCP server (api.usefastlane.ai/mcp), seen by an MCP directory on Nov 16, 2026.</td></tr>
+<tr><td class="y">Affiliate program?</td><td><span class="pill mid">Yes</span> Run on Affonso; terms not public. Similarweb lists affiliate as its least-used channel.</td></tr>
+<tr><td class="y">Free tools and SEO pages?</td><td><span class="pill mid">Yes</span> Free generators (hooks, AI UGC, AI influencer), "how to" guides and competitor review pages.</td></tr>
+<tr><td class="y">Listed in ChatGPT or Claude directories?</td><td><span class="pill off">Not found</span> Unlike Postiz, no directory listing was found in public sources.</td></tr>
+</table>
+<p><span class="tag">INFERENCE</span>Fastlane is closed and app-first: the swipe UI is the product. Postiz is open and agent-first: the agent is the UI. Fastlane added an MCP later, but its growth story is human-facing UX, calls and media.</p>
+
+<h3>{i:alert}Fastlane risks</h3>
+<table>
+<tr><th>Risk</th><th>Why it matters</th></tr>
+<tr><td class="y icn">{is:route}Moving up-market</td><td>The site now leads with Meta ads and $50k+/mo spenders; solo builders may get less attention.</td></tr>
+<tr><td class="y icn">{is:coins}Venture pace</td><td>Raised money and an SF team mean it has to keep growing fast; no profit claims.</td></tr>
+<tr><td class="y icn">{is:broken}Warmed accounts</td><td>Selling human-warmed TikTok and Instagram accounts carries platform-terms risk.</td></tr>
+<tr><td class="y icn">{is:trend}Traffic dip</td><td>Visits down 20.9% in October, though the domain move muddies this.</td></tr>
+<tr><td class="y icn">{is:eye}No proof</td><td>Every revenue number is self-reported; nothing since mid-2026.</td></tr>
+<tr><td class="y icn">{is:search}Name clash</td><td>"fastlane" is a well-known open-source iOS tool, which muddies branded search.</td></tr>
+</table>
+
+<h3>{i:grid}Postiz vs Fastlane</h3>
+<div class="scroll"><table>
+<tr><th></th><th>Postiz</th><th>Fastlane</th></tr>
+<tr><td class="y">Revenue</td><td>$520.5k MRR <span class="tag fact">VERIFIED</span></td><td>$69k MRR, mid-2026 <span class="tag">CLAIMED</span></td></tr>
+<tr><td class="y">Money per subscription</td><td>~$34 <span class="tag est">EST</span></td><td>~$69 or less <span class="tag est">EST</span></td></tr>
+<tr><td class="y">Funding</td><td>bootstrapped</td><td>VC-backed, two rounds</td></tr>
+<tr><td class="y">Code</td><td>open source, AGPL</td><td>closed</td></tr>
+<tr><td class="y">Interface</td><td>your agent</td><td>its swipe app</td></tr>
+<tr><td class="y">Makes the content?</td><td>no, posts what your agent makes</td><td>yes, including video</td></tr>
+<tr><td class="y">Top traffic source</td><td>organic search, 40%</td><td>direct, 51%</td></tr>
+<tr><td class="y">Visits, Oct 2026</td><td>524.2K</td><td>237.1K</td></tr>
+<tr><td class="y">Attribution</td><td>trial weeks, by hand</td><td>per post, as marketed</td></tr>
+</table></div>
+
+<!-- COMPETITORS -->
+<h2>{i:map}The other competitors</h2>
+<div class="tg">
+<div class="tabs">
+<button class="tab" data-p="c-larry" aria-selected="true">{i:cpu}Larry</button>
+<button class="tab" data-p="c-handler" aria-selected="false">{i:search}Handler</button>
+<button class="tab" data-p="c-dist" aria-selected="false">{i:image}Distribewt</button>
+<button class="tab" data-p="c-gen" aria-selected="false">{i:play}Genviral</button>
+<button class="tab" data-p="c-pb" aria-selected="false">{i:cal}Post Bridge</button>
+<button class="tab" data-p="c-rest" aria-selected="false">{i:list}The rest</button>
+</div>
+
+<section class="panel on" id="c-larry">
+<div class="meta"><div>Built by <b>Oliver Henry</b></div><div>On <b>OpenClaw</b></div><div>Sold? <b>No, free skill</b></div></div>
+<p>An OpenClaw agent that markets Oliver's iOS apps (Snugly, Liply) with TikTok slideshows. It posts through Postiz and reads RevenueCat to see which posts brought subscribers. He gave the skill away for free, then built LarryBrain, a paid skill marketplace.</p>
+<div class="bars">
+<div class="bar"><span>Views, first 5 days</span><div class="track"><div class="fillb c" style="width:6%"></div></div><span class="v">500K+</span></div>
+<div class="bar"><span>Views, one week</span><div class="track"><div class="fillb" style="width:100%"></div></div><span class="v">8M</span></div>
+</div>
+<table>
+<tr><th>Number</th><th>Value</th><th>Label</th></tr>
+<tr><td class="y">App MRR after the first week</td><td>$588 to $714</td><td><span class="tag">CLAIMED</span></td></tr>
+<tr><td class="y">Paying subscribers, two apps</td><td>108</td><td><span class="tag">CLAIMED</span></td></tr>
+<tr><td class="y">Cost per post</td><td>about $0.50 in API calls</td><td><span class="tag">CLAIMED</span></td></tr>
+<tr><td class="y">LarryBrain</td><td>246 paying subscribers, 600+ accounts</td><td><span class="tag">CLAIMED</span> Mar 2026</td></tr>
+<tr><td class="y">Everything combined</td><td>over $7,000 a month</td><td><span class="tag">CLAIMED</span> Mar 2026</td></tr>
+</table>
+<p><span class="tag">INFERENCE</span>Larry is the reference for "posts tied to paying users": its loop reads views, then downloads, trials and paid from RevenueCat, and rewrites hooks and onboarding. It is a recipe for builders, not a product, and Oliver says it took weeks of hand-holding.</p>
+</section>
+
+<section class="panel" id="c-handler">
+<div class="meta"><div>Site <b>gethandler.ai</b></div><div>Team <b>behind Flamme (acquired)</b></div><div>Plans <b>$39, $69, $149</b></div></div>
+<p>Finds TikToks doing far better than their account's usual views in your niche, then hands you a "dupe kit": hook, script and direction to remake it for your app, or an AI-creator remake. MCP connector and Chrome extension.</p>
+<p><span class="tag">CLAIMED</span>The founder says Flamme reached 200K+ users and 50M+ organic TikTok views with no paid spend. <span class="tag">CLAIMED</span>Vendor stat: 37% of 100x app TikToks came from accounts with under 1,000 usual views.</p>
+<p class="small">Answers "what should I post", not "which post made money".</p>
+</section>
+
+<section class="panel" id="c-dist">
+<div class="meta"><div>Founder <b>Abdirahman Areys</b></div><div>Status <b>pivoted Dec 5, 2026</b></div></div>
+<p>A hosted MCP server that turned an App Store link and real screenshots into TikTok and Instagram slideshows, with approval before posting and weekly reports.</p>
+<p>Pricing differs between his own posts: $19, $69, $199 in one; $9, $39, $149 in the later update. On Dec 5, 2026 the update says Distribewt pivoted to Dayverie, a $9 a month daily-brief agent, and the comparison post is now an archive. <span class="tag">CLAIMED</span></p>
+<p><span class="tag">INFERENCE</span>He marketed almost only through comparison posts on dev.to that rank him first. No traction numbers were ever published.</p>
+</section>
+
+<section class="panel" id="c-gen">
+<div class="meta"><div>Makers <b>Vik and Fekri</b></div><div>Plans <b>$29 to $199</b></div><div>Hosted accounts <b>$90 to $120 / mo each</b></div></div>
+<p>Slideshow and AI video studio plus a scheduler for 10 platforms, with API, CLI and MCP. Sells hosted TikTok accounts on real phones ($90 Android, $120 iPhone, per month). Its homepage says it replaces Postiz.</p>
+<p><span class="tag">CLAIMED</span>Homepage: "loved by 9,064 business owners". One customer quote: 2.2M views from 90 posts in 60 days. No revenue published.</p>
+</section>
+
+<section class="panel" id="c-pb">
+<div class="meta"><div>Founder <b>Jack Friks</b></div><div>Founded <b>Sep 2024</b></div></div>
+<p>A low-cost social scheduler, the closest product to Postiz's core. Also grown through the founder's build-in-public X account.</p>
+<div class="bars">
+<div class="bar"><span>MRR</span><div class="track"><div class="fillb" style="width:100%"></div></div><span class="v">$50.4k</span></div>
+<div class="bar"><span>Subscriptions</span><div class="track"><div class="fillb c" style="width:100%"></div></div><span class="v">1,618</span></div>
+</div>
+<p><span class="tag fact">VERIFIED</span>TrustMRR, synced Dec 6: all-time revenue $623,765; MRR up only 0.7% in 30 days. <span class="tag est">ESTIMATED</span>About $31 per subscription.</p>
+</section>
+
+<section class="panel" id="c-rest">
+<div class="scroll"><table>
+<tr><th>Product</th><th>What it does</th><th>Price</th><th>Traction</th></tr>
+<tr><td class="y">ReelFarm</td><td>Copies winning slideshow formats, autoposts</td><td class="nw">$19 to $349</td><td>~$30k a month, Jul 2026 <span class="tag">CLAIMED</span></td></tr>
+<tr><td class="y">Spreadcast</td><td>Turns App Store events (updates, 5-star reviews) into branded posts; MCP on all plans</td><td class="nw">Free, $29, $79</td><td>not public</td></tr>
+<tr><td class="y">Appsurge</td><td>Niche monitoring, weekly content plans, desktop app</td><td class="nw">$30 to $160</td><td>not public</td></tr>
+<tr><td class="y">SlideStorm</td><td>Slideshow generator and editor, posts to TikTok</td><td class="nw">$19 to $99</td><td>not public</td></tr>
+<tr><td class="y">ReelMoney</td><td>AI slideshows and AI influencers, India, 2025</td><td class="nw">from $19</td><td>not public</td></tr>
+<tr><td class="y">Superscale</td><td>Paid-ads agent for Meta, Google, TikTok</td><td class="nw">$49 to $399</td><td>not public</td></tr>
+<tr><td class="y">TokPortal</td><td>US TikTok accounts on real phones, credits</td><td class="nw">from $49</td><td>4,276 clients, 150K+ accounts <span class="tag">CLAIMED</span></td></tr>
+<tr><td class="y">CineRads</td><td>Slideshow generator on a quota</td><td class="nw">$25 to $199</td><td>not public</td></tr>
+<tr><td class="y">Encore, SlidesCockpit, HookEngine</td><td>New entrants copying top slideshows</td><td class="nw">varies</td><td>launch stage</td></tr>
+</table></div>
+</section>
+</div>
+
+<h3>{i:tag}Price range per month</h3>
+<p>Entry plan to top plan. Gray: priced by credits or add-ons, so real spend can run higher.</p>
+__PRICEBARS__
+<p class="small"><span class="tag">CLAIMED</span>Cost per slideshow across tools runs from about $1 (ReelFarm Starter) down to $0.20 (CineRads at volume), per a CineRads comparison. Larry's homemade cost was about $0.50 a post.</p>
+
+<h2>{i:target}What this means for a product that ties posts to paying users</h2>
+<p><span class="tag">INFERENCE</span>Everything below is my reading of the evidence above, not a fact.</p>
+<div class="steps">
+<div class="st"><div class="num">1</div><div><b>{i:flag}The slot is claimed, not proven</b>Fastlane markets signups and sales per post but shows no method or case. Postiz compares trial weeks; Handler, ReelFarm and Genviral measure views; Larry reads RevenueCat by hand. Win by showing the link with evidence, for apps.<span class="hint">Evidence: Fastlane tool pages, Postiz Dec 1 article, Larry guide, vendor pages.</span></div></div>
+<div class="st"><div class="num">2</div><div><b>{i:cpu}Ship agent-first on day one</b>MCP with OAuth, a CLI, a skill file and directory listings in ChatGPT and Claude. That one move took Postiz from $20k to $76k in about two months.</div></div>
+<div class="st"><div class="num">3</div><div><b>{i:link}Plug into where revenue already lives</b>RevenueCat, Stripe and App Store Connect are what Larry read. A product that joins post, install, trial and paid in one view does what Larry does without the hand-holding.</div></div>
+<div class="st"><div class="num">4</div><div><b>{i:alert}Attribution is the hard part</b>TikTok slideshows rarely carry clickable links, so a post-level answer will mostly come from timing, bio links with campaign tags, or "where did you hear about us" in onboarding. Say how confident each match is.</div></div>
+<div class="st"><div class="num">5</div><div><b>{i:exit}Sell lower churn, not more posts</b>Churn is the weak point of this market (ReelFarm 25 to 30%, Postiz once 23%). A tool that shows money per post gives a reason to stay that a post counter does not.</div></div>
+<div class="st"><div class="num">6</div><div><b>{i:coins}Price inside the $29 to $99 band</b>That is where Postiz, ReelFarm, Genviral and Handler sit, and Postiz's ~$34 average shows where buyers land.</div></div>
+<div class="st"><div class="num">7</div><div><b>{i:mega}Copy the Postiz content machine</b>Outcome-titled creator articles, 20 to 30 paid reposts each, then SEO pages written through the product's own MCP. Measure by trial weeks until your own attribution works.</div></div>
+<div class="st"><div class="num">8</div><div><b>{i:chat}Borrow Fastlane's call machine</b>An in-app button that trades a call for extra trial days gave Fastlane about 2,000 calls and its swipe UI. Cheap to copy, and it is how you would learn what "proof" buyers trust.</div></div>
+<div class="st"><div class="num">9</div><div><b>{i:broken}Stay inside platform rules</b>Pair with schedulers through their APIs instead of renting accounts on phones; TokPortal, Genviral's hosted accounts and Fastlane's warmed accounts carry platform-terms risk.</div></div>
+</div>
+
+<h2>{i:eye}Gaps</h2>
+<ul class="l">
+<li>Postiz: costs, margins, plan mix and trial-to-paid rate are not public.</li>
+<li>Postiz MRR before Dec 2026 comes from the founder's posts; only the latest number is Stripe-verified here.</li>
+<li>Handler, Genviral, Spreadcast, Appsurge, SlideStorm, ReelMoney and Superscale publish no revenue.</li>
+<li>Reddit was unreachable from the browser; customer voice comes from G2, Trustpilot, X and write-ups.</li>
+<li>Distribewt's two price lists conflict, and it has since pivoted.</li>
+<li>Fastlane: no revenue after mid-2026, round sizes, churn, trial terms and how per-post attribution works are not public. The $69k MRR currency is not stated.</li>
+</ul>
+
+<div class="foot">
+<p class="ink">Sources, read Dec 7, 2026</p>
+<ul>
+<li><a href="https://trustmrr.com/startup/postiz">TrustMRR: Postiz</a> and <a href="https://trustmrr.com/startup/post-bridge">Post Bridge</a></li>
+<li><a href="https://x.com/wickedguro">Nevo David on X</a> (MRR, churn, trials, ads, directory and content posts)</li>
+<li><a href="https://postiz.com/pricing">Postiz pricing</a> · <a href="https://github.com/gitroomhq/postiz-app">Postiz on GitHub</a></li>
+<li><a href="https://www.g2.com/products/postiz/reviews">G2</a> · <a href="https://www.trustpilot.com/review/postiz.com">Trustpilot</a> · <a href="https://www.similarweb.com/website/postiz.com/">Similarweb</a></li>
+<li><a href="https://x.com/oliverhenry/article/2022011925903667547">Oliver Henry: Larry guide</a> · <a href="https://x.com/oliverhenry/status/2030394095399588145">LarryBrain post</a> · <a href="https://www.openclawdc.com/blog/openclaw-tiktok-larry-loop/">Larry loop write-up</a></li>
+<li><a href="https://www.starterstory.com/stories/fastlane-create-winning-short-form-content-in-seconds">Starter Story: Fastlane launch (AUD 120k ARR)</a> · <a href="https://www.starterstory.com/stories/the-insanely-obvious-secret-behind-this-69k-month-saas">Starter Story: $69K/month interview</a> · <a href="https://superframeworks.com/case-study/fastlane">Superframeworks case study</a></li>
+<li><a href="https://www.fastlane.ai/pricing">Fastlane pricing</a> · <a href="https://www.fastlane.ai/tools/ai-ugc-video-generator">Fastlane AI UGC page</a> · <a href="https://www.similarweb.com/website/usefastlane.ai/">Similarweb: usefastlane.ai</a> · <a href="https://www.trustpilot.com/review/usefastlane.ai">Trustpilot</a></li>
+<li><a href="https://x.com/gauravsbuilding">Gaurav Thapa on X</a> · <a href="https://www.linkedin.com/in/gauravsthapa/">LinkedIn</a> · <a href="https://www.mcpbundles.com/skills/usefastlane-mcp-9868a54713">Fastlane MCP listing</a> · <a href="https://finance.yahoo.com/video/1m-arr-saas-founder-shares-163217683.html">Fastlane stack</a></li>
+<li><a href="https://www.producthunt.com/p/handler-ai-vibe-marketing-agent/handler-2">Handler on Product Hunt</a></li>
+<li><a href="https://dev.to/areys/best-ai-marketing-agents-for-indie-ios-app-developers-distribewt-vs-spreadcast-vs-appsurge-vs-37eg">Distribewt founder comparison (Spreadcast, Appsurge, Handler, ReelFarm)</a> · <a href="https://github.com/AbdiAreys/distribewt-mcp">Distribewt MCP</a></li>
+<li><a href="https://www.genviral.io/pricing.md">Genviral pricing</a> · <a href="https://genviral.io">Genviral homepage</a></li>
+<li><a href="https://toolradar.com/tools/spreadcast">Spreadcast</a> · <a href="https://ai.g2.com/marketplace/tools/slidestorm">SlideStorm</a> · <a href="https://slashdot.org/software/p/ReelMoney/">ReelMoney</a> · <a href="https://apps.shopify.com/superscale">Superscale</a></li>
+<li><a href="https://tokportal.com/pricing">TokPortal pricing</a> · <a href="https://www.tokportal.com/learn/cost-scale-tiktok-ugc-100-accounts">TokPortal scale claims</a></li>
+<li><a href="https://www.cinerads.com/blog/ai-ugc-cost">CineRads cost comparison</a></li>
+<li><a href="https://claude.ai/artifact/N1Z9MfpRagtZMSRkgVVibg">ReelFarm due diligence (earlier page)</a></li>
+</ul>
+</div>

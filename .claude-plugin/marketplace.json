@@ -7,7 +7,7 @@
     {
       "name": "skills",
       "source": "./",
-      "description": "Teaching agents to draw, animate and sell."
+      "description": "Skills for your AI agent: growth, motion and design."
     }
   ]
 }
