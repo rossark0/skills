@@ -15,6 +15,11 @@ sync() { # sync <repo> <skill> <paths...>
     mkdir -p "skills/$skill/$(dirname "$p")"
     cp -R "$tmp/$repo/$p" "skills/$skill/$(dirname "$p")/"
   done
+  # The README's pictures and videos stay in the skill's own repo: point to them there.
+  if [ -f "skills/$skill/README.md" ]; then
+    sed -i.bak -E "s#(src=\"|href=\"|\]\()(\./)?(assets/|example\.png|social-preview\.png)#\1https://github.com/rossark0/$repo/raw/main/\3#g" "skills/$skill/README.md"
+    rm -f "skills/$skill/README.md.bak"
+  fi
   echo "synced $skill from rossark0/$repo"
 }
 
@@ -22,6 +27,6 @@ sync() { # sync <repo> <skill> <paths...>
 sync rossark-motion-skill rossark-motion-skill SKILL.md MOTION.md templates tools \
   demo/ChefScene.swift demo/Color+Hex.swift demo/GardenScene.swift demo/OrbitScene.swift \
   demo/PhoneMockup.swift demo/RevealScene.swift demo/render.swift
-sync rossark-duolingo-character-style rossark-duolingo-character-style SKILL.md reference
-sync rossark-particles-drawing rossark-particles-drawing SKILL.md tools
+sync rossark-duolingo-character-style rossark-duolingo-character-style SKILL.md README.md reference
+sync rossark-particles-drawing rossark-particles-drawing SKILL.md README.md tools
 git status --short skills
