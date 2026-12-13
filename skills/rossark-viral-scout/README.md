@@ -1,5 +1,7 @@
 # Viral App Accounts On TikTok
 
+[![Watch the 30 second demo](https://github.com/rossark0/rossark-viral-scout/raw/main/assets/demo-poster.png)](https://github.com/rossark0/rossark-viral-scout/blob/main/assets/demo.mp4)
+
 For app founders and marketers who want to see which TikTok formats are selling apps right now.
 
 Your agent finds TikTok accounts that exist to promote one app and are going viral right now. It checks each one against 8 strict rules, with every number read from the pages, names the video format the account uses, and files it in an Obsidian vault: one note per account with its cover, top video, on-screen hook and format, plus format notes, niche indexes and a "Viral Formats" view with a recipe for each format. Each run ends with a list of the new accounts, their hooks, what was cut and why, and the leads not yet checked.
@@ -7,10 +9,10 @@ Your agent finds TikTok accounts that exist to promote one app and are going vir
 ## Install
 
 ```bash
-npx skills add rossark0/skills --skill rossark-viral-scout
+npx skills add rossark0/rossark-viral-scout
 ```
 
-`npx skills add rossark0/skills` installs all of my skills.
+It also comes with the rest of my skills: `npx skills add rossark0/skills`.
 
 It needs Python 3 and Claude's built-in browser, where it reads TikTok pages. The vault is a plain folder of Markdown notes, `~/Documents/App Formats Vault` unless you name another, best opened in Obsidian.
 

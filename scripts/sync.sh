@@ -18,6 +18,8 @@ sync() { # sync <repo> <skill> <paths...>
   # The README's pictures and videos stay in the skill's own repo: point to them there.
   if [ -f "skills/$skill/README.md" ]; then
     sed -i.bak -E "s#(src=\"|href=\"|\]\()(\./)?(assets/|example\.png|social-preview\.png)#\1https://github.com/rossark0/$repo/raw/main/\3#g" "skills/$skill/README.md"
+    # A video opens in GitHub's player, not as a download.
+    sed -i.bak -E "s#/raw/main/([^)\"]*\.mp4)#/blob/main/\1#g" "skills/$skill/README.md"
     rm -f "skills/$skill/README.md.bak"
   fi
   echo "synced $skill from rossark0/$repo"
@@ -29,4 +31,5 @@ sync rossark-motion-skill rossark-motion-skill SKILL.md MOTION.md templates tool
   demo/PhoneMockup.swift demo/RevealScene.swift demo/render.swift
 sync rossark-duolingo-character-style rossark-duolingo-character-style SKILL.md README.md reference
 sync rossark-particles-drawing rossark-particles-drawing SKILL.md README.md tools
+sync rossark-viral-scout rossark-viral-scout SKILL.md README.md references scripts
 git status --short skills
