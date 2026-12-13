@@ -22,6 +22,6 @@ sync() { # sync <repo> <skill> <paths...>
 sync rossark-motion-skill rossark-motion-skill SKILL.md MOTION.md templates tools \
   demo/ChefScene.swift demo/Color+Hex.swift demo/GardenScene.swift demo/OrbitScene.swift \
   demo/PhoneMockup.swift demo/RevealScene.swift demo/render.swift
-sync duolingo-character-style-skill duolingo-character-style SKILL.md reference
+sync rossark-duolingo-character-style rossark-duolingo-character-style SKILL.md reference
 sync rossark-particles-drawing rossark-particles-drawing SKILL.md tools
 git status --short skills

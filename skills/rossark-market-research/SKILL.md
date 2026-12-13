@@ -1,5 +1,5 @@
 ---
-name: market-research
+name: rossark-market-research
 description: 'Market and customer research for marketing, offers and copy, using the method of Hopkins, Ogilvy, Schwartz and Halbert: proof of demand, mining real customer phrases, competitors and the ads that keep running, a product dossier and interview scripts. Use when the person wants to understand their audience, validate an idea, prepare an offer or copy, analyze reviews, comments, DMs or transcripts, or map competitors, even without saying "research".'
 ---
 
@@ -18,7 +18,7 @@ It is the practice the greats agree on most. Hopkins read the product's technica
 This skill is part of a system that keeps context in `business-sheet.md`. Before asking anything, look for the sheet in this order: attachment in the conversation → Project files → the business folder on the person's computer, if the session can access folders (if the folder is not connected, ask for access to that folder only) → cloud connector → ask whether it exists.
 
 - **With a sheet:** read it, use the research questions and the gaps (sections 11 and 14) as the starting point, and ask only what is missing.
-- **No sheet and a broad request** (the whole business): suggest starting with the `business-diagnosis` skill, or ask the essential questions here.
+- **No sheet and a broad request** (the whole business): suggest starting with the `rossark-business-diagnosis` skill, or ask the essential questions here.
 - **No sheet and a narrow request** ("analyze these 200 reviews"): do the work and, at the end, offer to create the sheet with what you found.
 
 When you finish, update sections 4 (customer), 5 (market), 8 (proof) and 14 (gaps), add one line to the change log, and save the full dossier in `research/dossier-YYYY-MM-DD.md`. Save to the connected folder (ask permission the first time and keep the previous version of the sheet in `history/`) or deliver the files for download.
@@ -157,7 +157,7 @@ Deliver in this order, in the user's language, and save in `research/dossier-YYY
 9. **Compliance risks:** regulated claims and promises without proof.
 10. **Gaps and next steps,** with the Step 7 scripts when relevant.
 11. **Sources:** links and files consulted.
-12. **Briefing block** for the `offer-design` and `conversion-copy` skills:
+12. **Briefing block** for the `rossark-offer-design` and `rossark-conversion-copy` skills:
     - **Offer:** what it is, price, bonuses, guarantee, real deadline and the reason for the deadline.
     - **Audience:** situation, desire, previous attempts, objections and the 10 most representative verbatim phrases.
     - **Available proof:** only the usable kind, with the level of each.

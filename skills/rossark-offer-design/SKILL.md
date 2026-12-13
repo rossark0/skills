@@ -1,5 +1,5 @@
 ---
-name: offer-design
+name: rossark-offer-design
 description: 'Creates and improves offers and prices with method and evidence: desired result, obstacles turned into components, bonuses, guarantee, real deadline, offer ladder, unit economics and price display that follows US rules (cards, buy now pay later, subscriptions, free trials, fees and shipping). Use when the person wants to create or review an offer, price, plans, guarantee, bonuses, launch, upsell or subscription, or when the offer is not selling, even without saying "offer".'
 ---
 
@@ -14,8 +14,8 @@ Write the Offer Sheet and every answer in the language the user writes in. Defau
 This skill is part of a system that keeps context in `business-sheet.md`. Before asking anything, look for the sheet in this order: attachment in the conversation → Project files → the business folder on the person's computer, if the session can access folders (if the folder is not connected, ask for access to that folder only) → cloud connector → ask whether it exists. Also look for earlier versions of the offer in `offer/`.
 
 - **With a sheet:** use sections 2 (resources), 3 (numbers), 4 (customer), 5 (market), 6 (offer), 8 (proof) and 10 (constraints), and ask only what is missing.
-- **No sheet and a broad request:** suggest starting with the `business-diagnosis` skill, or ask the questions in the next section here.
-- **No customer research:** say that the offer will be built on hypotheses. The minimum is real phrases from the audience, their objections, their alternatives and the prices being charged. Ask for the raw material, research competitors' offers or recommend the `market-research` skill (its Research Dossier), and mark what is an assumption.
+- **No sheet and a broad request:** suggest starting with the `rossark-business-diagnosis` skill, or ask the questions in the next section here.
+- **No customer research:** say that the offer will be built on hypotheses. The minimum is real phrases from the audience, their objections, their alternatives and the prices being charged. Ask for the raw material, research competitors' offers or recommend the `rossark-market-research` skill (its Research Dossier), and mark what is an assumption.
 
 When you finish, save the Offer Sheet in `offer/offer-vN.md`, update sections 6 (offer), 3 (unit economics), 12 (tests) and 14 (gaps) of the Business Sheet and its change log. Save in the connected folder (ask permission the first time and keep the previous version of the sheet in `history/`) or deliver the files for download.
 

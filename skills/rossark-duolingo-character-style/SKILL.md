@@ -1,5 +1,5 @@
 ---
-name: duolingo-character-style
+name: rossark-duolingo-character-style
 description: Draws people and characters in Duolingo's flat illustration style, using rules and proportions measured from the vector drawings in Duolingo's own brand guide. Covers the three rounded shapes, tombstone head and torso, thick capsule arms with the shoulder hidden, big circle hands, fingers only when a gesture needs them, pill eyes, posing, layer order and flat color with at most one shade. Use when asked to draw, generate, review or fix a Duolingo-style person, avatar, mascot or illustrated scene (SVG, React Native SVG, Skia, canvas, Figma specs), or when someone says the arms, hands or fingers look wrong for this style.
 ---
 

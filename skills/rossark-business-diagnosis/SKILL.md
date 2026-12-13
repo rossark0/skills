@@ -1,5 +1,5 @@
 ---
-name: business-diagnosis
+name: rossark-business-diagnosis
 description: 'Front door for starting, improving or scaling a business, brand, product or offer. Interviews the person according to their level and stage, creates and updates the Business Sheet (a living document, looked for in the attachment, the folder or the cloud), diagnoses the bottleneck and points to the next step. Use whenever someone asks for help with their own business, marketing, sales, positioning or growth, or brings a Business Sheet, even without asking for a diagnosis.'
 ---
 
@@ -25,10 +25,10 @@ A mistake in an earlier link contaminates all the following ones. A brilliant he
 
 | Skill | When it comes in | What it feeds in the sheet |
 |---|---|---|
-| `business-diagnosis` (this one) | Start of everything, broad request, periodic review | All sections; it owns the diagnosis and the priorities |
-| `market-research` | Understanding customer, demand and competition | Customer, market, proof, gaps |
-| `offer-design` | Creating or improving offer, price, guarantee, bonuses | Offer and numbers |
-| `conversion-copy` | Writing or reviewing an ad, page, VSL, email, SMS | Test log |
+| `rossark-business-diagnosis` (this one) | Start of everything, broad request, periodic review | All sections; it owns the diagnosis and the priorities |
+| `rossark-market-research` | Understanding customer, demand and competition | Customer, market, proof, gaps |
+| `rossark-offer-design` | Creating or improving offer, price, guarantee, bonuses | Offer and numbers |
+| `rossark-conversion-copy` | Writing or reviewing an ad, page, VSL, email, SMS | Test log |
 | Compliance check (no dedicated skill in this set) | Checking the law and platform policies before publishing | Constraints |
 
 If the skill you point to is not installed, do the essential part here and say in one line what it would do better. For the compliance check, cover the basics in this skill and recommend a lawyer for anything that depends on it.
@@ -213,7 +213,7 @@ The rest (running ads, reviews, prices, promises) you research.
 
 ## Step 3: Desk research, without asking
 
-With web access, run 3 to 8 searches to anchor the diagnosis: the competitors named, ads that have been running for months in the ad libraries (such as the Meta Ad Library), public reviews and complaints, the price range. Record them as [FACT], with link and date. Deep research is the job of the `market-research` skill.
+With web access, run 3 to 8 searches to anchor the diagnosis: the competitors named, ads that have been running for months in the ad libraries (such as the Meta Ad Library), public reviews and complaints, the price range. Record them as [FACT], with link and date. Deep research is the job of the `rossark-market-research` skill.
 
 ## Step 4: Diagnosis
 

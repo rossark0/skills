@@ -18,7 +18,7 @@ From a local checkout, run `npx skills add .` in the repo root.
 
 - [rossark-motion-skill](skills/rossark-motion-skill/SKILL.md): Bring anything drawn to life with calm, believable 60 fps motion, in React Native and SwiftUI. Own repo: [rossark0/rossark-motion-skill](https://github.com/rossark0/rossark-motion-skill).
 - [rossark-particles-drawing](skills/rossark-particles-drawing/SKILL.md): Draw anything in white dots, even an SVG the agent writes line by line while it talks, with motion where no dot ever jumps. Own repo: [rossark0/rossark-particles-drawing](https://github.com/rossark0/rossark-particles-drawing).
-- [duolingo-character-style](skills/duolingo-character-style/SKILL.md): Draw people and characters in Duolingo's flat illustration style, with rules measured from its brand guide. Own repo: [rossark0/duolingo-character-style-skill](https://github.com/rossark0/duolingo-character-style-skill).
+- [rossark-duolingo-character-style](skills/rossark-duolingo-character-style/SKILL.md): Draw people and characters in Duolingo's flat illustration style, with rules measured from its brand guide. Own repo: [rossark0/rossark-duolingo-character-style](https://github.com/rossark0/rossark-duolingo-character-style).
 - [rossark-visual-doc](skills/rossark-visual-doc/SKILL.md): Dark, icon-rich one-page visual docs and due diligence files, with VERIFIED / CLAIMED / ESTIMATED labels on every number. Makes KPI tiles, tabs, line charts, funnel diagrams, price-range bars and evidence labels. Installs with the rest; to build and check a page, run these from the skill folder (needs npm for the Geist font and `pip install playwright && playwright install chromium` for the check):
 
   ```sh
@@ -26,11 +26,11 @@ From a local checkout, run `npx skills add .` in the repo root.
   python3 scripts/shot.py page.html shots
   ```
 - [rossark-viral-slideshows](skills/rossark-viral-slideshows/SKILL.md): Make TikTok and Instagram photo carousels that promote your app, in formats copied from posts that went viral. Give it your App Store link and it pulls your icon, store card and screenshots, finds images on Pinterest, writes the slides and renders them with a swipeable preview. Comes with 3 formats read from real viral posts (chat DMs with reaction faces, question cards, ranked cards), and builds a new one from any post you bring. The first run sets up a Python environment with `bash scripts/setup.sh` (needs Python 3 and Google Chrome).
-- [business-diagnosis](skills/business-diagnosis/SKILL.md): Interview a founder, keep a living Business Sheet, find the bottleneck and the next step.
-- [market-research](skills/market-research/SKILL.md): Research a market and its customers: proof of demand, real customer phrases and competitors.
-- [offer-design](skills/offer-design/SKILL.md): Design offers and prices, with bonuses, guarantees, an offer ladder and US pricing rules.
-- [conversion-copy](skills/conversion-copy/SKILL.md): Write, grade and rewrite conversion copy for ads, sales pages, VSLs, email and checkout.
-- [aso-global](skills/aso-global/SKILL.md): Find App Store and Google Play keywords and write store metadata, one market at a time.
+- [rossark-business-diagnosis](skills/rossark-business-diagnosis/SKILL.md): Interview a founder, keep a living Business Sheet, find the bottleneck and the next step.
+- [rossark-market-research](skills/rossark-market-research/SKILL.md): Research a market and its customers: proof of demand, real customer phrases and competitors.
+- [rossark-offer-design](skills/rossark-offer-design/SKILL.md): Design offers and prices, with bonuses, guarantees, an offer ladder and US pricing rules.
+- [rossark-conversion-copy](skills/rossark-conversion-copy/SKILL.md): Write, grade and rewrite conversion copy for ads, sales pages, VSLs, email and checkout.
+- [rossark-aso-global](skills/rossark-aso-global/SKILL.md): Find App Store and Google Play keywords and write store metadata, one market at a time.
 
 ## License
 

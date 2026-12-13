@@ -1,5 +1,5 @@
 ---
-name: conversion-copy
+name: rossark-conversion-copy
 description: 'Writes, reviews and grades conversion copy in American English by default, or in any language the person asks for: ads (image, carousel, video), VSL scripts, landing pages, sales pages, emails, SMS, WhatsApp and checkout. Rates each passage from poor to excellent, explains which principle it hits or breaks, with the reference and strength of evidence, rewrites it and proposes a test. Use whenever someone asks for copy, a headline, a hook, a script, a review or an improvement of sales text, even without saying "copy".'
 ---
 
@@ -16,7 +16,7 @@ Write the copy in the language the person asks for. If they don't say, write in 
 This skill is part of a system that keeps context in `business-sheet.md`. Before asking anything, look for the sheet in this order: attachment in the conversation → Project files → the business folder on the person's computer, if the session can access folders (if the folder isn't connected, ask for access to that folder only) → cloud connector → ask whether it exists.
 
 - **With a sheet:** use sections 4 (customer and verbatim phrases), 5 (market), 6 (offer), 7 (brand and tone), 8 (proof), 9 (funnel and metrics) and 10 (constraints), and ask only what is missing for the piece.
-- **Without a sheet:** go ahead with the minimum brief below. If the problem looks bigger than the piece (weak offer, wrong market), suggest the `business-diagnosis` skill; with no real phrases from the audience, suggest `market-research`.
+- **Without a sheet:** go ahead with the minimum brief below. If the problem looks bigger than the piece (weak offer, wrong market), suggest the `rossark-business-diagnosis` skill; with no real phrases from the audience, suggest `rossark-market-research`.
 
 When you finish, save the final piece in `copy/[piece]-vN.md`, log the test hypotheses in section 12 of the sheet and what changed in the change log. Save to the connected folder (ask permission the first time and keep the previous version of the sheet in `history/`) or hand over the files for download.
 
@@ -55,7 +55,7 @@ In up to 5 lines, check the chain. A mistake at an earlier stage contaminates th
 - **Match:** do the ad, page and checkout promise the same thing, in the same words?
 - **Bottleneck:** where does the funnel leak? Use the metrics.
 
-If the bottleneck isn't the copy, say so plainly and point to the right skill (`offer-design`, `market-research`).
+If the bottleneck isn't the copy, say so plainly and point to the right skill (`rossark-offer-design`, `rossark-market-research`).
 
 ### The reader: awareness and sophistication
 
@@ -199,7 +199,7 @@ Use these as strong hypotheses, not laws. Swapping words rarely changes the game
 
 **Objections.** List the 3 to 5 real objections and answer each one in the text. Naming the weak point without answering it persuades less [STRONG]. Template: "You might be thinking [objection]. Fair enough. [Answer with proof]."
 
-**Offer and price in the copy.** Every obstacle becomes a component, bonus or guarantee; give a real reason for the price, the deadline and the promotion. A money-back guarantee is a promise you must keep: state its conditions clearly and use "money-back guarantee" only if you refund the full price on request (FTC guides, 16 CFR 239.3). No federal rule gives US buyers a general right to cancel online purchases (the FTC Cooling-Off Rule excludes sales made entirely online), so the guarantee you offer is a real choice, not a legal minimum. Price per day only for small amounts [STRONG for small amounts]. Don't count on the decoy option [CONTESTED]. "Because" isn't a magic word [CONTESTED]: give the real reason. To design the offer, use the `offer-design` skill.
+**Offer and price in the copy.** Every obstacle becomes a component, bonus or guarantee; give a real reason for the price, the deadline and the promotion. A money-back guarantee is a promise you must keep: state its conditions clearly and use "money-back guarantee" only if you refund the full price on request (FTC guides, 16 CFR 239.3). No federal rule gives US buyers a general right to cancel online purchases (the FTC Cooling-Off Rule excludes sales made entirely online), so the guarantee you offer is a real choice, not a legal minimum. Price per day only for small amounts [STRONG for small amounts]. Don't count on the decoy option [CONTESTED]. "Because" isn't a magic word [CONTESTED]: give the real reason. To design the offer, use the `rossark-offer-design` skill.
 
 **Urgency and scarcity.** Modest, conditional effect (Barton and colleagues, 2022) [MODERATE]: supply scarcity works better for experiences and high-involvement purchases; demand scarcity, for utilitarian products. Only if it's true, with the reason, closing at the announced time. Timers that reset, permanent "only 3 spots left" and fake "was $X, now $Y" prices are deceptive: the FTC lists baseless countdown timers, false low-stock messages and false high-demand messages as dark patterns (FTC, *Bringing Dark Patterns to Light*, 2022), and a "was" price must be a real price the product was openly sold at for a reasonably substantial period (16 CFR 233.1).
 

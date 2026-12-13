@@ -1,5 +1,5 @@
 ---
-name: aso-global
+name: rossark-aso-global
 description: Runs the app's ASO (App Store Optimization) market by market, on the App Store and Google Play, from the needs map to keywords per language, validation with data, metadata and measurement. Use whenever the user talks about ASO, store keywords, the title, subtitle, keywords or description on the store, localizing the app's store page, or wants to work on a new country or language, even without using the acronym.
 ---
 
