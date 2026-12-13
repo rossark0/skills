@@ -1,6 +1,6 @@
 # Viral App Accounts On TikTok
 
-[![Watch the 30 second demo](https://github.com/rossark0/rossark-viral-scout/raw/main/assets/demo-poster.png)](https://github.com/rossark0/rossark-viral-scout/blob/main/assets/demo.mp4)
+[![30 second demo](https://github.com/rossark0/rossark-viral-scout/raw/main/assets/demo.gif)](https://github.com/rossark0/rossark-viral-scout/blob/main/assets/demo.mp4)
 
 For app founders and marketers who want to see which TikTok formats are selling apps right now.
 
