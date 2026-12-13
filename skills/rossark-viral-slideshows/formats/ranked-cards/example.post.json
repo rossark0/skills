@@ -1,0 +1,61 @@
+{
+  "name": "example-ranked",
+  "format": "ranked-cards",
+  "app": "app",
+  "theme": {
+    "bg": "#fece2c",
+    "ink": "#16130b",
+    "soft": "#6b5609",
+    "mark": "#16130b"
+  },
+  "caption": "be honest, where did your sign land? 😭 search \"<app>\" on the app store #zodiacsigns #fyp",
+  "slides": [
+    {
+      "kind": "cover",
+      "text": "zodiac signs ranked by how fast they quit their new year's resolution",
+      "glyphs": "♈♉♊♋♌♍♎♏♐♑♒♓",
+      "size": 104
+    },
+    {
+      "kind": "item",
+      "rank": 1,
+      "title": "gemini",
+      "tag": "quits: jan 2",
+      "text": "started 4 new habits on jan 1. quit 5 by jan 2.",
+      "glyph": "♊"
+    },
+    {
+      "kind": "item",
+      "rank": 2,
+      "title": "sagittarius",
+      "tag": "quits: jan 3",
+      "text": "booked a flight instead of going to the gym.",
+      "glyph": "♐",
+      "size": 104
+    },
+    {
+      "kind": "item",
+      "rank": 3,
+      "title": "aries",
+      "tag": "quits: jan 4",
+      "text": "went 100% on day one. pulled a muscle on day two.",
+      "glyph": "♈"
+    },
+    {
+      "kind": "item",
+      "rank": 12,
+      "title": "capricorn",
+      "tag": "quits: never",
+      "text": "still going. a little smug about it.",
+      "glyph": "♑",
+      "size": 104
+    },
+    {
+      "kind": "outro",
+      "title": "not a capricorn?",
+      "text": "make a pact with a friend.|4 lives, so one off day isn't the end.",
+      "cta": "search kairo on the app store",
+      "screenshot": 6
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{# slide: {"kind": "hook", "text": "5 *funny questions*|you've never asked|your boyfriend 😭", "size": 100}
+   Wrap the words to highlight in *stars*: they sit in a solid pill in the slide's ink color. | breaks lines. #}
+{% from "_parts.html" import bar, foot, rich with context %}
+{% block style %}{% include "_card.css" %}
+.q { left: 64px; right: 64px; font-size: {{ slide.size | default(100) }}px; line-height: 1.2; }
+{% endblock %}
+{% block body %}{{ bar() }}<div class="q">{{ rich(slide.text) }}</div>{{ foot() }}{% endblock %}

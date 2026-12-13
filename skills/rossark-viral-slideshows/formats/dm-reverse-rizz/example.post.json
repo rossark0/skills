@@ -1,0 +1,292 @@
+{
+ "name": "example",
+ "format": "dm-reverse-rizz",
+ "app": "app",
+ "images": {
+  "hook": "images/<nervous reaction face>/<file>.jpg",
+  "power_up": "images/<confident or powered-up face>/<file>.jpg",
+  "suspicious": "images/<suspicious side-eye face>/<file>.jpg",
+  "side_eye": "images/<unimpressed glance>/<file>.jpg",
+  "puzzled": "images/<confused face>/<file>.jpg",
+  "shock": "images/<intense or shocked face>/<file>.jpg",
+  "smug": "images/<smug grin>/<file>.jpg",
+  "story": "images/<aesthetic scene, no people: the story she posted>/<file>.jpg"
+ },
+ "data": {
+  "messages": {
+   "story": [
+    "story",
+    null
+   ],
+   "m1": [
+    "me",
+    "Matcha at 9pm? You're either a genius or a menace"
+   ],
+   "h1": [
+    "her",
+    "Both"
+   ],
+   "h2": [
+    "her",
+    "Who even are you lol"
+   ],
+   "m2": [
+    "me",
+    "The guy who finally got a reply after 3 weeks"
+   ],
+   "h3": [
+    "her",
+    "Wait you were counting?"
+   ],
+   "h4": [
+    "her",
+    "That's kinda creepy"
+   ],
+   "h5": [
+    "her",
+    "Or kinda cute idk"
+   ],
+   "m3": [
+    "me",
+    "Cute. Definitely cute"
+   ],
+   "m4": [
+    "me",
+    "Creepy would've been counting the hours"
+   ],
+   "h6": [
+    "her",
+    "Okay that made me laugh. Still not giving you my number"
+   ],
+   "m5": [
+    "me",
+    "Good, I wasn't going to ask. Yet"
+   ],
+   "h7": [
+    "her",
+    "Yet??"
+   ],
+   "m6": [
+    "me",
+    "I waited 3 weeks for a reply, I can wait 3 more"
+   ],
+   "h8": [
+    "her",
+    "No way"
+   ],
+   "h9": [
+    "her",
+    "You'd really wait that long?"
+   ],
+   "m7": [
+    "me",
+    "For the right person, easily. For you? We'll see"
+   ],
+   "m8": [
+    "me",
+    "No pressure though"
+   ],
+   "h10": [
+    "her",
+    "Okay you're actually dangerous"
+   ],
+   "m9": [
+    "me",
+    "Only to people who leave me on delivered"
+   ],
+   "h11": [
+    "her",
+    "Fine, take my number"
+   ],
+   "h12": [
+    "her",
+    "Text me tomorrow"
+   ],
+   "tap": [
+    "tap",
+    null
+   ]
+  }
+ },
+ "slides": [
+  {
+   "kind": "reaction",
+   "image": "hook",
+   "text": "Texting the girl who left you|on delivered for 3 weeks"
+  },
+  {
+   "kind": "chat",
+   "messages": [
+    "story",
+    "m1"
+   ]
+  },
+  {
+   "kind": "chat",
+   "messages": [
+    "story",
+    "m1",
+    "h1",
+    "h2"
+   ]
+  },
+  {
+   "kind": "chat",
+   "messages": [
+    "h1",
+    "h2",
+    "m2"
+   ]
+  },
+  {
+   "kind": "reaction",
+   "image": "power_up",
+   "text": "Power level rising"
+  },
+  {
+   "kind": "chat",
+   "messages": [
+    "m2",
+    "h3",
+    "h4",
+    "h5"
+   ]
+  },
+  {
+   "kind": "reaction",
+   "image": "suspicious",
+   "text": "She can't decide"
+  },
+  {
+   "kind": "chat",
+   "messages": [
+    "h3",
+    "h4",
+    "h5",
+    "m3",
+    "m4"
+   ]
+  },
+  {
+   "kind": "chat",
+   "messages": [
+    "m3",
+    "m4",
+    "h6"
+   ]
+  },
+  {
+   "kind": "reaction",
+   "image": "side_eye",
+   "text": "She's playing hard to get"
+  },
+  {
+   "kind": "app",
+   "context": [
+    "h6"
+   ],
+   "suggestion": "m5"
+  },
+  {
+   "kind": "chat",
+   "messages": [
+    "h6",
+    "m5"
+   ]
+  },
+  {
+   "kind": "chat",
+   "messages": [
+    "m5",
+    "h7"
+   ]
+  },
+  {
+   "kind": "mark",
+   "image": "puzzled",
+   "mark": "?",
+   "pos": [
+    905,
+    110
+   ]
+  },
+  {
+   "kind": "chat",
+   "messages": [
+    "h7",
+    "m6"
+   ]
+  },
+  {
+   "kind": "chat",
+   "messages": [
+    "m6",
+    "h8",
+    "h9"
+   ]
+  },
+  {
+   "kind": "app",
+   "context": [
+    "m6",
+    "h8",
+    "h9"
+   ],
+   "suggestion": "m7"
+  },
+  {
+   "kind": "chat",
+   "messages": [
+    "h8",
+    "h9",
+    "m7",
+    "m8"
+   ]
+  },
+  {
+   "kind": "chat",
+   "messages": [
+    "m7",
+    "m8",
+    "h10"
+   ]
+  },
+  {
+   "kind": "reaction",
+   "image": "shock",
+   "text": "It's over 9000"
+  },
+  {
+   "kind": "app",
+   "context": [
+    "m7",
+    "m8",
+    "h10"
+   ],
+   "suggestion": "m9"
+  },
+  {
+   "kind": "chat",
+   "messages": [
+    "m7",
+    "m8",
+    "h10",
+    "m9"
+   ]
+  },
+  {
+   "kind": "chat",
+   "messages": [
+    "m9",
+    "h11",
+    "h12",
+    "tap"
+   ]
+  },
+  {
+   "kind": "reaction",
+   "image": "smug",
+   "text": "And that's how she got|left on delivered"
+  }
+ ]
+}

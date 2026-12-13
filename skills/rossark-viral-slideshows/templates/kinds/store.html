@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{# Shared kind, works in any format.
+   slide: {"kind": "store", "text": "the app I used|link in bio", "background": "#000"}
+   The App Store header card (icon, name, subtitle) captured by app_kit.py, centered, with an optional caption above it.
+   Falls back to the rounded icon and the app name when there is no store capture. #}
+{% block style %}
+body { background: {{ slide.background | default(canvas.background) }}; }
+.wrap { display: flex; flex-direction: column; align-items: center; gap: 70px; width: 100%; padding: 0 60px; }
+.cap { font-family: Inter, var(--sys); font-weight: 700; font-size: 68px; line-height: 1.25; text-align: center;
+       color: {{ slide.color | default('#fff') }}; }
+.card { width: 960px; border-radius: 44px; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+.icon { width: 360px; height: 360px; }
+.name { font-family: Inter, var(--sys); font-weight: 800; font-size: 72px; color: {{ slide.color | default('#fff') }}; }
+{% endblock %}
+{% block body %}
+<div class="center"><div class="wrap">
+  {% if slide.text is defined and slide.text %}<div class="cap">{{ slide.text | lines }}</div>{% endif %}
+  {% if app.store_header %}<img class="card" src="{{ app.store_header }}">
+  {% else %}{% if app.icon_rounded %}<img class="icon" src="{{ app.icon_rounded }}">{% endif %}<div class="name">{{ app.short_name }}</div>{% endif %}
+</div></div>
+{% endblock %}

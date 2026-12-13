@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{# slide: {"kind": "tip", "image": "<key>", "number": 1, "title": "short tip title", "text": "one or two lines that explain it", "focus": "50% 50%"} #}
+{% block style %}
+{% include "_photo.css" %}
+.num { top: 560px; font-weight: 900; font-size: 150px; line-height: 1; opacity: .95; }
+.title { top: 760px; font-weight: 800; font-size: 76px; line-height: 1.14; letter-spacing: -1px; }
+.body { top: 1010px; font-weight: 500; font-size: 48px; line-height: 1.32; opacity: .94; }
+{% endblock %}
+{% block body %}
+<img class="bg" src="{{ img(slide.image) }}" style="object-position: {{ slide.focus | default('50% 50%') }}">
+<div class="dim"></div>
+<div class="txt num">{{ slide.number | default(n - 1) }}.</div>
+<div class="txt title">{{ slide.title | lines }}</div>
+{% if slide.text is defined %}<div class="txt body">{{ slide.text | lines }}</div>{% endif %}
+{% endblock %}

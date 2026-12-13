@@ -1,0 +1,14 @@
+{
+  "id": "dm-reverse-rizz",
+  "name": "DM chat with reaction faces",
+  "summary": "A staged Instagram DM conversation that grows one screenshot at a time, broken up by black-and-white reaction stills with short captions and by app screens that suggest the next reply.",
+  "canvas": { "width": 1080, "height": 1920, "scale": 1, "background": "#000000" },
+  "kinds": {
+    "reaction": "reaction.html",
+    "mark": "mark.html",
+    "chat": "chat.html",
+    "app": "app.html"
+  },
+  "theme": { "app_title": "#ff4a78", "app_bg_top": "#c4d8ff", "app_bg_bottom": "#e8f0ff", "suggest": "#1e8cff" },
+  "source": { "platform": "tiktok", "handle": "@reverserizzler", "url": "https://www.tiktok.com/@reverserizzler/photo/7709131509055245589", "read_on": "2026-12-12", "views": "543.2K", "likes": "85K" }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "question-cards",
+  "name": "Question cards",
+  "summary": "Plain pastel cards with a progress bar: a dare-style hook ('5 funny questions you've never asked your boyfriend'), one question per slide in a new color, the app's name small at the bottom, and a last slide that says to search the app on the App Store.",
+  "canvas": { "width": 1080, "height": 1440, "scale": 1, "background": "#dce2fa" },
+  "kinds": { "hook": "hook.html", "question": "question.html", "search": "search.html" },
+  "theme": {
+    "palettes": [
+      { "bg": "#dce2fa", "ink": "#22388f", "track": "#c3cbeb" },
+      { "bg": "#f5dcef", "ink": "#8c2a74", "track": "#e8c3df" },
+      { "bg": "#f8e9b5", "ink": "#7f4a06", "track": "#ead79a" },
+      { "bg": "#e3dcf7", "ink": "#4a2fa0", "track": "#cfc4ee" },
+      { "bg": "#f6d6c8", "ink": "#8a2c10", "track": "#e9bfae" },
+      { "bg": "#d5eec5", "ink": "#2c5a12", "track": "#bcdcaa" }
+    ],
+    "search_bg": "#faf3e9",
+    "footer": "{app} App"
+  },
+  "source": {
+    "platform": "tiktok",
+    "pattern_seen_on": ["@lucasmila19 (Capybara Cards)", "@closerconversations (Closer)", "@trydeepen (Deepen)", "@couple_syx (Flamingo)", "@kayna.staps (Penguin Cards)", "@ihavesolutionsforlove (HH Talk)"],
+    "read_from": "https://www.tiktok.com/@lucasmila19/photo/7716644468773981470",
+    "evidence": "6 app accounts in the App Formats Vault, top posts 95K to 589K views (checked 2026-12-09); the post read had 516.9K views, 39.5K likes, 340 comments"
+  }
+}

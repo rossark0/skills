@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{# slide: {"kind": "item", "rank": 1, "title": "gemini", "tag": "quits: jan 2", "text": "started 4 habits on jan 1, quit 5 by jan 2", "glyph": "♊", "image": "<key>", "side": "left|right", "size": 96}
+   One ranked item. Text block on one side, the glyph (or an image key) big in the opposite bottom corner. Sides alternate by slide unless "side" is set. #}
+{% from "_logo.html" import logo with context %}
+{% set side = slide.side | default('left' if n % 2 == 0 else 'right') %}
+{% block style %}{% include "_rank.css" %}
+.txt { position: absolute; top: 210px; {{ 'left: 84px; right: 300px; text-align: left;' if side == 'left' else 'right: 84px; left: 300px; text-align: right;' }} }
+.rank { font-family: Inter, var(--sys); font-weight: 800; font-size: 64px; letter-spacing: -1px; color: {{ theme.soft }}; }
+.ttl { position: static; font-size: {{ slide.size | default(124) }}px; margin-top: 6px; }
+.tag { display: inline-block; margin-top: 26px; background: {{ theme.ink }}; color: {{ theme.bg }}; font-family: Inter, var(--sys); font-weight: 800;
+       font-size: 44px; text-transform: uppercase; letter-spacing: -.5px; padding: 8px 22px 10px; border-radius: 14px; }
+.line { position: static; margin-top: 34px; font-size: 64px; line-height: 1.04; letter-spacing: -1.5px; }
+.glyph { position: absolute; bottom: -40px; {{ 'right: 40px;' if side == 'left' else 'left: 40px;' }} font-family: "Apple Symbols", "Segoe UI Symbol", var(--sys);
+         font-size: 560px; line-height: 1; color: {{ theme.mark }}; }
+.pic { position: absolute; bottom: 0; {{ 'right: 0;' if side == 'left' else 'left: 0;' }} width: 560px; height: 620px; object-fit: contain; object-position: bottom; }
+{% endblock %}
+{% block body %}{{ logo() }}
+<div class="txt">
+  {% if slide.rank is defined %}<div class="rank">#{{ slide.rank }}</div>{% endif %}
+  <div class="big ttl">{{ slide.title | lines }}</div>
+  {% if slide.tag is defined %}<div class="tag">{{ slide.tag }}</div>{% endif %}
+  {% if slide.text is defined %}<div class="big line">{{ slide.text | lines }}</div>{% endif %}
+</div>
+{% if slide.image is defined %}<img class="pic" src="{{ img(slide.image) }}">{% elif slide.glyph is defined %}<div class="glyph">{{ slide.glyph }}&#xFE0E;</div>{% endif %}
+{% endblock %}

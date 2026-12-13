@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% from "_chat.html" import thread with context %}
+{# slide: {"kind": "chat", "messages": ["h1", "h2", "m2"]} — the visible part of the DM, oldest first. #}
+{% block style %}
+{% include "_chat.css" %}
+.screen { width: 1170px; background: #000; padding: 44px 42px; }
+{% endblock %}
+{% block body %}
+<div class="center"><div class="screen thread" data-fit>{{ thread(slide.messages) }}</div></div>
+{% endblock %}

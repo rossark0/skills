@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{# slide: {"kind": "question", "text": "if you had to kidnap me,|how would you do it?", "size": 88, "palette": 2}
+   One question per slide. The color moves to the next palette on every slide unless "palette" is set. #}
+{% from "_parts.html" import bar, foot, rich with context %}
+{% block style %}{% include "_card.css" %}
+.q { font-size: {{ slide.size | default(88) }}px; }
+{% endblock %}
+{% block body %}{{ bar() }}<div class="q">{{ rich(slide.text) }}</div>{{ foot() }}{% endblock %}

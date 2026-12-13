@@ -25,6 +25,7 @@ From a local checkout, run `npx skills add .` in the repo root.
   python3 scripts/vx.py build body.html page.html "Page title" parts.py
   python3 scripts/shot.py page.html shots
   ```
+- [rossark-viral-slideshows](skills/rossark-viral-slideshows/SKILL.md): Make TikTok and Instagram photo carousels that promote your app, in formats copied from posts that went viral. Give it your App Store link and it pulls your icon, store card and screenshots, finds images on Pinterest, writes the slides and renders them with a swipeable preview. Comes with 3 formats read from real viral posts (chat DMs with reaction faces, question cards, ranked cards), and builds a new one from any post you bring. The first run sets up a Python environment with `bash scripts/setup.sh` (needs Python 3 and Google Chrome).
 - [business-diagnosis](skills/business-diagnosis/SKILL.md): Interview a founder, keep a living Business Sheet, find the bottleneck and the next step.
 - [market-research](skills/market-research/SKILL.md): Research a market and its customers: proof of demand, real customer phrases and competitors.
 - [offer-design](skills/offer-design/SKILL.md): Design offers and prices, with bonuses, guarantees, an offer ladder and US pricing rules.

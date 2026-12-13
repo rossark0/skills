@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{# slide: {"kind": "mark", "image": "<images key>", "mark": "?", "pos": [905, 110]} — a reaction still with one big glyph, no caption.
+   pos is the glyph's top-left in the 1200x1200 square; move it off the face. #}
+{% block style %}
+{% include "_reaction.css" %}
+.sq .mark { position: absolute; font-family: Inter, var(--sys); font-weight: 700; font-size: 260px; line-height: 1; color: #fff;
+            text-shadow: 7px 7px 12px rgba(0,0,0,.7); }
+{% endblock %}
+{% block body %}
+{% set pos = slide.pos | default([855, 445]) %}
+<div class="center"><div class="sq" data-fit>
+  <img src="{{ img(slide.image) }}" style="object-position: {{ slide.focus | default('50% 40%') }}">
+  <div class="shade"></div>
+  <div class="mark" style="left: {{ pos[0] }}px; top: {{ pos[1] }}px">{{ slide.mark | default('?') }}</div>
+</div></div>
+{% endblock %}

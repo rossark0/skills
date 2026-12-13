@@ -1,0 +1,14 @@
+{
+  "id": "ranked-cards",
+  "name": "Ranked cards",
+  "summary": "A brand-color carousel: the app's logo small on top of every slide, a big uppercase title on the cover, then one item per slide (rank, name, one short line) in big uppercase type with one large picture or glyph in a corner, text and picture swapping sides from slide to slide.",
+  "canvas": { "width": 1080, "height": 1350, "scale": 1, "background": "#fece2c" },
+  "kinds": { "cover": "cover.html", "item": "item.html", "outro": "outro.html" },
+  "theme": { "bg": "#fece2c", "ink": "#16130b", "soft": "#6b5609", "mark": "#16130b" },
+  "source": {
+    "platform": "tiktok",
+    "pattern_seen_on": ["@lora.wrld (Lora)", "@kcalmapp (kcalm)", "@fitia.app.espanol (Fitia)", "@trytoo.ai.app (TryToo)", "@mia.mentalhealth (Venty)"],
+    "read_from": "https://www.tiktok.com/@lora.wrld/photo/7715167871944363278",
+    "evidence": "5 app accounts in the App Formats Vault use ranking or listicle carousels, top posts 13K to 190K views (checked 2026-12-09). The post read: 12 slides, 190.4K views, 6,190 likes, 138 comments."
+  }
+}

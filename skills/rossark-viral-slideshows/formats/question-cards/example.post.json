@@ -1,0 +1,15 @@
+{
+  "name": "example-questions",
+  "format": "question-cards",
+  "app": "app",
+  "caption": "send this to your boyfriend 😭 he said ... search \"<app>\" on the app store for more questions #boyfriend #couplequestions #fyp",
+  "slides": [
+    { "kind": "hook", "text": "5 *funny questions*|you've never asked|your boyfriend 😭" },
+    { "kind": "question", "text": "if you could swap lives with me for a day, what's the first thing you'd do?" },
+    { "kind": "question", "text": "what's a habit of mine you secretly copy?" },
+    { "kind": "question", "text": "what would my villain origin story be?" },
+    { "kind": "question", "text": "which of my friends would you trust with your phone?" },
+    { "kind": "question", "text": "describe our relationship as a movie title." },
+    { "kind": "search", "small": "for more questions", "screens": [1, 2, 3] }
+  ]
+}

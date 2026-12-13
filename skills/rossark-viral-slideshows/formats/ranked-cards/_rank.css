@@ -1,0 +1,5 @@
+body { background: {{ slide.background | default(theme.bg) }}; color: {{ theme.ink }}; }
+.logo { position: absolute; left: 0; right: 0; top: 74px; display: flex; justify-content: center; align-items: center; gap: 16px;
+        font-family: Inter, var(--sys); font-weight: 700; font-size: 50px; letter-spacing: -1px; color: {{ theme.ink }}; }
+.logo img { width: 62px; height: 62px; border-radius: 14px; }
+.big { position: absolute; font-family: Inter, var(--sys); font-weight: 800; text-transform: uppercase; letter-spacing: -2.5px; line-height: .98; color: {{ theme.ink }}; }

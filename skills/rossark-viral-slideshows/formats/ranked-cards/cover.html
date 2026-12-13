@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{# slide: {"kind": "cover", "text": "zodiac signs ranked by|how fast they quit|their new year's resolution", "glyphs": "♈♉♊♋♌♍♎♏♐♑♒♓", "size": 112}
+   The title in big uppercase under the logo; "glyphs" (optional) is a row of symbols or emoji along the bottom, in place of the reference's photos of famous people. #}
+{% from "_logo.html" import logo with context %}
+{% block style %}{% include "_rank.css" %}
+.big { left: 84px; right: 70px; top: 230px; font-size: {{ slide.size | default(112) }}px; }
+.row { position: absolute; left: 50px; right: 50px; bottom: 70px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 28px;
+       font-family: "Apple Symbols", "Segoe UI Symbol", var(--sys); font-size: 150px; line-height: 1.05; color: {{ theme.ink }}; }
+{% endblock %}
+{% block body %}{{ logo() }}<div class="big">{{ slide.text | lines }}</div>
+{% if slide.glyphs is defined %}<div class="row">{% for g in slide.glyphs %}<span>{{ g }}&#xFE0E;</span>{% endfor %}</div>{% endif %}{% endblock %}

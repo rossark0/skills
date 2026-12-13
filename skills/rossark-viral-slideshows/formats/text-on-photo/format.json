@@ -1,0 +1,9 @@
+{
+  "id": "text-on-photo",
+  "name": "Tips over moody photos",
+  "summary": "A listicle carousel: a bold hook over an aesthetic photo, one numbered tip per slide over more photos, and one slide where the app is the tip, shown on a phone.",
+  "canvas": { "width": 1080, "height": 1920, "scale": 1, "background": "#000000" },
+  "kinds": { "hook": "hook.html", "tip": "tip.html", "app": "app.html" },
+  "theme": { "text": "#ffffff", "shade": 0.42 },
+  "source": { "platform": "tiktok", "note": "A common app-account format, built here as a starting point rather than read from one post." }
+}

@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{# slide: {"kind": "hook", "image": "<key>", "text": "big line|second line", "small": "optional line under it", "focus": "50% 50%"} #}
+{% block style %}
+{% include "_photo.css" %}
+.hook { top: 50%; transform: translateY(-58%); font-weight: 800; font-size: 92px; line-height: 1.12; letter-spacing: -1.5px; }
+.small { top: calc(50% + 230px); font-weight: 500; font-size: 44px; opacity: .92; }
+{% endblock %}
+{% block body %}
+<img class="bg" src="{{ img(slide.image) }}" style="object-position: {{ slide.focus | default('50% 50%') }}">
+<div class="dim"></div>
+<div class="txt hook">{{ slide.text | lines }}</div>
+{% if slide.small is defined %}<div class="txt small">{{ slide.small }}</div>{% endif %}
+{% endblock %}

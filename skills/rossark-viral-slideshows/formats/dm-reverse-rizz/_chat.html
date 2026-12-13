@@ -1,0 +1,22 @@
+{#
+  thread(keys): draws DM messages from data.messages, in order.
+  A message is [who, text] with who = "me" | "her" | "story" | "tap".
+  "story" draws the "You replied to their story" label and a thumbnail of images.story.
+  "tap" draws the grey "Double-tap to ❤️" hint under the last message.
+#}
+{% macro thread(keys) %}
+  {% set ns = namespace(last=none) %}
+  {% for k in keys %}
+    {% set m = data.messages[k] %}
+    {% set who = m[0] %}
+    {% if who == "story" %}
+      <div class="story {{ 'first' if ns.last is none }}"><div class="story-label">You replied to their story</div><img src="{{ img('story') }}"></div>
+      {% set ns.last = "me" %}
+    {% elif who == "tap" %}
+      <div class="tap">Double-tap to ❤️</div>
+    {% else %}
+      <div class="b {{ who }} {{ 'first' if ns.last is none else ('same' if ns.last == who else 'switch') }}" data-tight>{{ m[1] }}</div>
+      {% set ns.last = who %}
+    {% endif %}
+  {% endfor %}
+{% endmacro %}

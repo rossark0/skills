@@ -1,0 +1,3 @@
+{% macro bar() %}<div class="bar"><i style="width: {{ (100 * n / total) | round(1) }}%"></i></div>{% endmacro %}
+{% macro foot() %}<div class="foot">{{ theme.footer | replace('{app}', app.short_name) }}</div>{% endmacro %}
+{% macro rich(text) %}{% for part in text.split('*') %}{% if loop.index is even %}<span class="hl">{{ part | lines }}</span>{% else %}{{ part | lines }}{% endif %}{% endfor %}{% endmacro %}

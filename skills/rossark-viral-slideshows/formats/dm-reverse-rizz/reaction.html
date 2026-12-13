@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{# slide: {"kind": "reaction", "image": "<images key>", "text": "line one|line two"} — square black-and-white still, caption bottom left. #}
+{% block style %}
+{% include "_reaction.css" %}
+{% endblock %}
+{% block body %}
+<div class="center"><div class="sq" data-fit>
+  <img src="{{ img(slide.image) }}" style="object-position: {{ slide.focus | default('50% 40%') }}">
+  <div class="shade"></div>
+  {% if slide.text is defined and slide.text %}<div class="cap">{{ slide.text | lines }}</div>{% endif %}
+</div></div>
+{% endblock %}

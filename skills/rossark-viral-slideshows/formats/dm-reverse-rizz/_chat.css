@@ -1,0 +1,14 @@
+/* Instagram-style DM, dark mode, drawn at 3x phone scale (1170 px wide). --s scales everything (the app card uses 0.78). */
+.thread { --s: 1; display: flex; flex-direction: column; font-family: var(--sys); }
+.thread .b { max-width: calc(800px * var(--s)); font-size: calc(45px * var(--s)); line-height: calc(56px * var(--s));
+             padding: calc(22px * var(--s)) calc(40px * var(--s)); border-radius: calc(50px * var(--s)); color: #fff;
+             overflow-wrap: break-word; }
+.thread .b.me { align-self: flex-end; background: linear-gradient(#8b3dff, #644cff); }
+.thread .b.her { align-self: flex-start; background: #262626; }
+.thread .b.same { margin-top: calc(6px * var(--s)); }
+.thread .b.switch { margin-top: calc(22px * var(--s)); }
+.thread .story { align-self: flex-end; display: flex; flex-direction: column; align-items: flex-end; margin-bottom: calc(14px * var(--s)); }
+.thread .story:not(.first) { margin-top: calc(22px * var(--s)); }
+.thread .story-label { font-size: calc(34px * var(--s)); color: #a8a8a8; height: calc(52px * var(--s)); }
+.thread .story img { width: calc(300px * var(--s)); height: calc(520px * var(--s)); object-fit: cover; border-radius: calc(34px * var(--s)); }
+.thread .tap { font-size: calc(30px * var(--s)); color: #a8a8a8; margin: calc(12px * var(--s)) 0 0 calc(12px * var(--s)); height: calc(40px * var(--s)); }

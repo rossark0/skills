@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+{#
+  Every slide template extends this page. It gives you:
+  - a body exactly the canvas size (format.json "canvas"), black by default
+  - Inter from Google Fonts (any weight, italic too) and the system font stack as --sys
+  - .center: a full-canvas flex box that centers its child
+  - data-fit on an element: after layout, it is scaled to fit inside the canvas (keeping its center).
+      data-fit="contain" (default) fits both ways; data-fit="width" fills the canvas width.
+      Design big pieces (a 1170 px wide phone screenshot, a 1200 px square photo) at their natural size and let fit scale them.
+  - data-tight on a text bubble: its width shrinks to its longest wrapped line, like a real chat bubble.
+  - The renderer waits for fonts and every <img> before shooting, so use <img> rather than CSS background images.
+  Blocks: head (extra <link>/<style>), style (CSS), body.
+#}
+<html><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=block" rel="stylesheet">
+{% block head %}{% endblock %}
+<style>
+  :root { --sys: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, "Segoe UI", Roboto, sans-serif; }
+  html, body { margin: 0; padding: 0; }
+  * { box-sizing: border-box; }
+  body { width: {{ canvas.width }}px; height: {{ canvas.height }}px; overflow: hidden; position: relative;
+         background: {{ canvas.background }}; color: #fff; font-family: var(--sys);
+         -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; }
+  .center { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+  [data-fit] { flex: none; transform-origin: center center; }
+  img { display: block; }
+  {% block style %}{% endblock %}
+</style></head>
+<body>
+{% block body %}{% endblock %}
+<script>
+(async () => {
+  try { await document.fonts.ready; } catch (e) {}
+  await Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; })));
+  // Chat-style bubbles: shrink each to its widest wrapped line.
+  document.querySelectorAll('[data-tight]').forEach(el => {
+    const r = document.createRange(); r.selectNodeContents(el);
+    let max = 0; for (const rc of r.getClientRects()) max = Math.max(max, rc.width);
+    const cs = getComputedStyle(el);
+    const w = Math.ceil(max + parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight) + parseFloat(cs.borderLeftWidth) + parseFloat(cs.borderRightWidth)) + 1;
+    if (w < el.getBoundingClientRect().width) el.style.width = w + 'px';
+  });
+  // Scale big pieces to the canvas.
+  const W = {{ canvas.width }}, H = {{ canvas.height }};
+  document.querySelectorAll('[data-fit]').forEach(el => {
+    const w = el.offsetWidth, h = el.offsetHeight;
+    const mode = el.getAttribute('data-fit') || 'contain';
+    const s = mode === 'width' ? W / w : Math.min(W / w, H / h);
+    el.style.transform = `scale(${s})`;
+  });
+  await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+  document.body.dataset.ready = '1';
+})();
+</script>
+</body></html>

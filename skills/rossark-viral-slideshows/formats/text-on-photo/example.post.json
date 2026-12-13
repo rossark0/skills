@@ -1,0 +1,19 @@
+{
+  "name": "example-tips",
+  "format": "text-on-photo",
+  "app": "app",
+  "images": {
+    "rain": "images/<rainy window aesthetic>/<file>.jpg",
+    "desk": "images/<cozy desk night aesthetic>/<file>.jpg",
+    "walk": "images/<evening walk aesthetic>/<file>.jpg",
+    "tea": "images/<tea and book aesthetic>/<file>.jpg"
+  },
+  "slides": [
+    { "kind": "hook", "image": "rain", "text": "4 things that fixed|my 2am overthinking", "small": "save this for tonight" },
+    { "kind": "tip", "image": "desk", "number": 1, "title": "write the thought down", "text": "on paper, not your phone.|it stops looping once it's out" },
+    { "kind": "tip", "image": "walk", "number": 2, "title": "10 minutes outside|before dinner", "text": "daylight earlier = sleepier later" },
+    { "kind": "app", "image": "rain", "number": 3, "text": "a 10-minute wind-down|before bed", "screenshot": 1 },
+    { "kind": "tip", "image": "tea", "number": 4, "title": "same bedtime,|even on weekends", "text": "boring, but it works" },
+    { "kind": "store", "text": "the app from #3|link in bio" }
+  ]
+}

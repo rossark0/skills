@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% from "_chat.html" import thread with context %}
+{# slide: {"kind": "app", "context": ["m6", "h8", "h9"], "suggestion": "m7"}
+   The app's screen: the pasted conversation in a dark card, "tap to copy", then the suggested reply.
+   Title = the app's short name (from the app kit) with its icon; color = theme.app_title unless the post sets theme.use_app_color. #}
+{% set title_color = app.accent_on_light if (theme.use_app_color | default(false) and app.accent_on_light) else theme.app_title %}
+{% block style %}
+{% include "_chat.css" %}
+.app { width: 1170px; background: linear-gradient({{ theme.app_bg_top }}, {{ theme.app_bg_bottom }}); padding-bottom: 60px; }
+.top { height: 200px; position: relative; }
+.top .nav { position: absolute; top: 34px; font-family: Inter, var(--sys); font-weight: 700; font-size: 80px; line-height: 1; color: {{ title_color }}; }
+.top .back { left: 60px; } .top .plus { right: 60px; }
+.top .title { position: absolute; left: 0; right: 0; top: 50px; display: flex; justify-content: center; align-items: center; gap: 22px;
+              font-family: Inter, var(--sys); font-weight: 900; font-style: italic; font-size: 84px; line-height: 1; color: {{ title_color }}; }
+.top .title img { width: 92px; height: 92px; }
+.card { margin: 0 110px; background: #0d0d0d; border-radius: 44px; padding: 34px 23px 28px; }
+.copy { text-align: center; margin-top: 26px; font-size: 30px; line-height: 36px; color: #8c96aa; }
+.sug { margin: 34px 110px 0; display: flex; flex-direction: column; }
+.sug .b.me { background: {{ theme.suggest }}; }
+{% endblock %}
+{% block body %}
+<div class="center"><div class="app" data-fit>
+  <div class="top">
+    <span class="nav back">‹</span>
+    <div class="title">{% if app.icon_rounded %}<img src="{{ app.icon_rounded }}">{% endif %}<span>{{ app.short_name }}</span></div>
+    <span class="nav plus">+</span>
+  </div>
+  <div class="card thread" style="--s: .78">{{ thread(slide.context) }}</div>
+  <div class="copy">tap to copy</div>
+  <div class="sug thread">{{ thread([slide.suggestion]) }}</div>
+</div></div>
+{% endblock %}
