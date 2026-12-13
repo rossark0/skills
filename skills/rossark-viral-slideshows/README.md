@@ -1,4 +1,4 @@
-<img width="900" alt="Six slides made with this skill for the habit app Kairo: a dark Instagram DM, two pastel question cards, and three yellow ranking slides with zodiac symbols, ending on the app's screen and 'search kairo on the app store'" src="assets/hero.jpg" />
+<img width="900" alt="Six slides from one post made with this skill: black-and-white Goku and Vegeta reaction faces with captions like 'Power level rising' and 'It's over 9000', between dark Instagram DM screens and the app's reply screen" src="assets/hero.jpg" />
 
 # Viral Slideshows For Your App
 
@@ -6,7 +6,7 @@ For app founders and marketers who want TikTok and Instagram carousels that alre
 
 Give your agent an App Store link and a format, and it makes a finished carousel: every slide rendered, a caption with hashtags, and a preview you can swipe through like TikTok. The formats come from real posts by app accounts that went viral. The skill copies their structure, not their content, and makes it about your app.
 
-Every slide above was made with this skill for one app, Kairo, in three formats.
+The slides above are from one post made with this skill, in the DM reverse rizz format with Dragon Ball reaction faces.
 
 ## Install
 
@@ -62,7 +62,7 @@ A ranking in the app's brand color, the logo on every slide, one item per slide 
 
 <img width="560" alt="Dark Instagram DM slides with purple and grey bubbles, and an app screen between them" src="assets/dm-reverse-rizz.jpg" />
 
-A staged Instagram DM where one person talks the other into something, broken up by black-and-white reaction faces and the app's own screens. Read from [@reverserizzler](https://www.tiktok.com/@reverserizzler/photo/7709131509055245589) (542K views). 1080×1920. The reaction faces are left out of the picture above because they come from your own image searches.
+A staged Instagram DM where one person talks the other into something, broken up by black-and-white reaction faces and the app's own screens. Read from [@reverserizzler](https://www.tiktok.com/@reverserizzler/photo/7709131509055245589) (542K views). 1080×1920. The top of this page shows a full example with Dragon Ball faces.
 
 ### Text on photo
 
