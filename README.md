@@ -22,7 +22,7 @@ From a local checkout, run `npx skills add .` in the repo root. Each skill's fol
 
 ## Skills
 
-- [rossark-motion-skill](skills/rossark-motion-skill/SKILL.md): Bring anything drawn to life with calm, believable 60 fps motion, in React Native and SwiftUI. Own repo: [rossark0/rossark-motion-skill](https://github.com/rossark0/rossark-motion-skill).
+- [rossark-motion-skill](https://github.com/rossark0/rossark-motion-skill): Bring anything drawn to life with calm, believable 60 fps motion, in React Native and SwiftUI.
 - [rossark-particles-drawing](https://github.com/rossark0/rossark-particles-drawing): Draw anything in white dots, even an SVG the agent writes line by line while it talks, with motion where no dot ever jumps.
 - [rossark-duolingo-character-style](https://github.com/rossark0/rossark-duolingo-character-style): Draw people and characters in Duolingo's flat illustration style, with rules measured from its brand guide.
 - [rossark-visual-doc](skills/rossark-visual-doc): Dark, icon-rich one-page visual docs and due diligence files, with VERIFIED / CLAIMED / ESTIMATED labels on every number. Makes KPI tiles, tabs, line charts, funnel diagrams, price-range bars and evidence labels. Installs with the rest; to build and check a page, run these from the skill folder (needs npm for the Geist font and `pip install playwright && playwright install chromium` for the check):
